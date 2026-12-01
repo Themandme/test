@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:20:50.847Z",
+  "generatedAt": "2026-12-01T00:07:36.108Z",
   "scope": "Official non-Workday ATS boards; 10-mile town-centre proxy around Owings Mills",
   "maxFailedRefreshRuns": 3,
   "sourceHealth": [
@@ -7,56 +7,56 @@
       "name": "JMS Celebree School",
       "provider": "bamboohr",
       "status": "success",
-      "fetched": 13,
+      "fetched": 11,
       "kept": 4
     },
     {
       "name": "STEPS Behavioral Health",
       "provider": "bamboohr",
       "status": "success",
-      "fetched": 1,
+      "fetched": 0,
       "kept": 0
     },
     {
       "name": "The 1916 Company",
       "provider": "bamboohr",
       "status": "success",
-      "fetched": 12,
+      "fetched": 13,
       "kept": 1
     },
     {
       "name": "Curaleaf",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 238,
+      "fetched": 241,
       "kept": 0
     },
     {
       "name": "Mercer Advisors",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 96,
+      "fetched": 100,
       "kept": 0
     },
     {
       "name": "Cellular Sales",
       "provider": "icims",
       "status": "success",
-      "fetched": 979,
+      "fetched": 990,
       "kept": 0
     },
     {
       "name": "Crash Champions",
       "provider": "icims",
       "status": "success",
-      "fetched": 38,
+      "fetched": 41,
       "kept": 0
     },
     {
       "name": "Dewberry",
       "provider": "icims",
       "status": "success",
-      "fetched": 519,
+      "fetched": 525,
       "kept": 0
     },
     {
@@ -70,14 +70,14 @@
       "name": "FutureCare",
       "provider": "icims",
       "status": "success",
-      "fetched": 166,
+      "fetched": 167,
       "kept": 0
     },
     {
       "name": "Marvin",
       "provider": "icims",
       "status": "success",
-      "fetched": 76,
+      "fetched": 78,
       "kept": 2
     },
     {
@@ -85,13 +85,13 @@
       "provider": "icims",
       "status": "success",
       "fetched": 600,
-      "kept": 2
+      "kept": 3
     },
     {
       "name": "Bartlett Tree Experts",
       "provider": "icims",
       "status": "success",
-      "fetched": 486,
+      "fetched": 487,
       "kept": 4
     },
     {
@@ -112,21 +112,21 @@
       "name": "Nexplore",
       "provider": "rippling",
       "status": "success",
-      "fetched": 96,
+      "fetched": 98,
       "kept": 0
     },
     {
       "name": "WPM Real Estate Management",
       "provider": "rippling",
       "status": "success",
-      "fetched": 15,
+      "fetched": 17,
       "kept": 5
     },
     {
       "name": "America's Best",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 922,
+      "fetched": 918,
       "kept": 0
     },
     {
@@ -140,18 +140,32 @@
       "name": "Public Storage",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 550,
+      "fetched": 585,
       "kept": 2
     },
     {
       "name": "Sonic Automotive",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 304,
+      "fetched": 305,
       "kept": 4
     }
   ],
   "jobs": [
+    {
+      "company": "OSL Retail Services",
+      "title": "Territory Sales Lead - W2577/W3804/W1867",
+      "url": "https://uscareers-oslrs.icims.com/jobs/105400/territory-sales-lead---w2577-w3804-w1867/job",
+      "location": "US-MD-COCKEYSVILLE | US-MD-RANDALLSTOWN | US-MD-WESTMINSTER",
+      "postedAtMs": 1796014800000,
+      "datePosted": "2026-11-30T05:00:00.000Z",
+      "days": 0,
+      "salary": null,
+      "source": "Direct ATS (icims)",
+      "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
     {
       "company": "OSL Retail Services",
       "title": "Wireless Retail Sales Associate - W3804",
@@ -159,7 +173,7 @@
       "location": "US-MD-RANDALLSTOWN",
       "postedAtMs": 1795582800000,
       "datePosted": "2026-11-25T05:00:00.000Z",
-      "days": 4,
+      "days": 5,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
@@ -173,7 +187,7 @@
       "location": "US-MD-Finksburg",
       "postedAtMs": 1795496400000,
       "datePosted": "2026-11-24T05:00:00.000Z",
-      "days": 5,
+      "days": 6,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
@@ -187,7 +201,7 @@
       "location": "US-MD-Finksburg",
       "postedAtMs": 1795496400000,
       "datePosted": "2026-11-24T05:00:00.000Z",
-      "days": 5,
+      "days": 6,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
@@ -201,7 +215,7 @@
       "location": "US-VA-WOODSTOCK",
       "postedAtMs": 1795410000000,
       "datePosted": "2026-11-23T05:00:00.000Z",
-      "days": 6,
+      "days": 7,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
@@ -215,7 +229,7 @@
       "location": "US-MD-Finksburg",
       "postedAtMs": 1792728000000,
       "datePosted": "2026-10-23T04:00:00.000Z",
-      "days": 37,
+      "days": 38,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
@@ -229,7 +243,7 @@
       "location": "US-MD-Finksburg",
       "postedAtMs": 1792728000000,
       "datePosted": "2026-10-23T04:00:00.000Z",
-      "days": 37,
+      "days": 38,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
@@ -243,7 +257,7 @@
       "location": "US-MD-Glen Burnie, MD | US-MD-Hanover | US-MD-Elkridge | US-MD-Glen Burnie, MD | US-MD-Owings Mills | US-MD-Baltimore",
       "postedAtMs": 1791950400000,
       "datePosted": "2026-10-14T04:00:00.000Z",
-      "days": 46,
+      "days": 47,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
@@ -257,7 +271,7 @@
       "location": "US-MD-Baltimore | US-MD-Hanover | US-MD-Elkridge | US-MD-Glen Burnie, MD | US-MD-Owings Mills",
       "postedAtMs": 1791950400000,
       "datePosted": "2026-10-14T04:00:00.000Z",
-      "days": 46,
+      "days": 47,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
