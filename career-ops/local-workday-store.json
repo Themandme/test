@@ -7,7 +7,7 @@
     "postedOn": "Posted Today",
     "url": "https://advanceauto.wd5.myworkdayjobs.com/advanceexternalcareers/job/6497-Centerville-Rd-Ste-308-Williamsburg-VA-23188/Commercial-Parts-Pro_R-0621016",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 2,
+    "sourceFailureRuns": 3,
     "sourceFailure": "initial request: 429"
   },
   {
@@ -17,9 +17,9 @@
     "days": 0,
     "postedOn": "Posted Today",
     "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/bjscareers/job/Transportation-DC-Elkton-MD-0773/Dispatcher-Perishables-Overnights_R263780-1",
-    "sourceRefreshStatus": "partial-current",
-    "sourceFailureRuns": 0,
-    "sourceFailure": "page 3/64: 429"
+    "sourceRefreshStatus": "retained-source-error",
+    "sourceFailureRuns": 1,
+    "sourceFailure": "initial request: 429"
   },
   {
     "company": "BJ's Wholesale Club",
@@ -28,9 +28,152 @@
     "days": 0,
     "postedOn": "Posted Today",
     "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/bjscareers/job/Bowie-MD-0132/Overnight-Forklift-Driver_R262660",
+    "sourceRefreshStatus": "retained-source-error",
+    "sourceFailureRuns": 1,
+    "sourceFailure": "initial request: 429"
+  },
+  {
+    "company": "Sunrise Senior Living",
+    "title": "LPN Med Care Manager",
+    "location": "Washington, DC - Sunrise on Connecticut Avenue",
+    "days": 0,
+    "postedOn": "Posted Today",
+    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Washington-DC---Sunrise-on-Connecticut-Avenue/LPN-Med-Care-Manager_JR132920",
     "sourceRefreshStatus": "partial-current",
     "sourceFailureRuns": 0,
-    "sourceFailure": "page 3/64: 429"
+    "sourceFailure": "page 5/87: 429"
+  },
+  {
+    "company": "Sunrise Senior Living",
+    "title": "Care Manager",
+    "location": "Chevy Chase, MD - Brighton Gardens of Friendship Heights",
+    "days": 0,
+    "postedOn": "Posted Today",
+    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Chevy-Chase-MD---Brighton-Gardens-of-Friendship-Heights/Care-Manager_JR132664-1",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 5/87: 429"
+  },
+  {
+    "company": "Sunrise Senior Living",
+    "title": "Med Care Manager",
+    "location": "Pikesville, MD - Sunrise of Pikesville",
+    "days": 0,
+    "postedOn": "Posted Today",
+    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Pikesville-MD---Sunrise-of-Pikesville/Med-Care-Manager_JR132727",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 5/87: 429"
+  },
+  {
+    "company": "Sunrise Senior Living",
+    "title": "Certified Medication Tech",
+    "location": "Arlington, VA - Sunrise at Bluemont Park",
+    "days": 0,
+    "postedOn": "Posted Today",
+    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Arlington-VA---Sunrise-at-Bluemont-Park/Certified-Medication-Tech_JR128067",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 5/87: 429"
+  },
+  {
+    "company": "Sunrise Senior Living",
+    "title": "Assistant Sales Director",
+    "location": "Reston, VA - Sunrise of Reston Town Center",
+    "days": 0,
+    "postedOn": "Posted Today",
+    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Reston-VA---Sunrise-of-Reston-Town-Center/Assistant-Sales-Director_JR132780",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 5/87: 429"
+  },
+  {
+    "company": "Sunrise Senior Living",
+    "title": "Medication Technician",
+    "location": "Arlington, VA - Sunrise of Arlington VA",
+    "days": 0,
+    "postedOn": "Posted Today",
+    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Arlington-VA---Sunrise-of-Arlington-VA/Medication-Care-Manager---Senior-Living_JR132896",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 5/87: 429"
+  },
+  {
+    "company": "Sunrise Senior Living",
+    "title": "Medication Technician",
+    "location": "Alexandria, VA - Sunrise of Alexandria",
+    "days": 0,
+    "postedOn": "Posted Today",
+    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Alexandria-VA---Sunrise-of-Alexandria/Med-Care-Manager_JR132724",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 5/87: 429"
+  },
+  {
+    "company": "Sunrise Senior Living",
+    "title": "Registered Medication Aide (VA Licensure required)",
+    "location": "Reston, VA - Sunrise of Reston Town Center",
+    "days": 0,
+    "postedOn": "Posted Today",
+    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Reston-VA---Sunrise-of-Reston-Town-Center/Med-Tech_JR132403",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 5/87: 429"
+  },
+  {
+    "company": "Sunrise Senior Living",
+    "title": "Dishwasher",
+    "location": "Falls Church, VA - Sunrise of Falls Church",
+    "days": 0,
+    "postedOn": "Posted Today",
+    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Falls-Church-VA---Sunrise-of-Falls-Church/Dishwasher_JR114463-1",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 5/87: 429"
+  },
+  {
+    "company": "Sunrise Senior Living",
+    "title": "Dishwasher",
+    "location": "Fairfax, VA - Sunrise at Fair Oaks VA",
+    "days": 0,
+    "postedOn": "Posted Today",
+    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Fairfax-VA---Sunrise-at-Fair-Oaks-VA/Dishwasher_JR132809-1",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 5/87: 429"
+  },
+  {
+    "company": "Sunrise Senior Living",
+    "title": "Medication Technician",
+    "location": "Oakton, VA - Sunrise at Hunter Mill",
+    "days": 0,
+    "postedOn": "Posted Today",
+    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Oakton-VA---Sunrise-at-Hunter-Mill/Medication-Technician_JR132846",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 5/87: 429"
+  },
+  {
+    "company": "Sunrise Senior Living",
+    "title": "Housekeeper",
+    "location": "McLean, VA - Sunrise of McLean",
+    "days": 0,
+    "postedOn": "Posted Today",
+    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/McLean-VA---Sunrise-of-McLean/Housekeeper_JR132817",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 5/87: 429"
+  },
+  {
+    "company": "Sunrise Senior Living",
+    "title": "Dining Services Manager",
+    "location": "Bethesda, MD - Fox Hill",
+    "days": 0,
+    "postedOn": "Posted Today",
+    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Bethesda-MD---Fox-Hill/Dining-Services-Coordinator1_JR131148-1",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 5/87: 429"
   },
   {
     "company": "Sunrise Senior Living",
@@ -40,8 +183,41 @@
     "postedOn": "Posted Today",
     "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Silver-Spring-MD---Bedford-Court/Maintenance-Coordinator_JR132478",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
-    "sourceFailure": "initial request: 429"
+    "sourceFailureRuns": 2,
+    "sourceFailure": "page 5/87: 429"
+  },
+  {
+    "company": "M&T Bank (campus)",
+    "title": "2027 Community Branch Management Program - Downtown Baltimore",
+    "location": "Baltimore, MD",
+    "days": 1,
+    "postedOn": "Posted Yesterday",
+    "url": "https://mtb.wd5.myworkdayjobs.com/campus/job/Baltimore-MD/XMLNAME-2027-Community-Branch-Management-Program---Downtown-Baltimore_R92615",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 2/5: 429"
+  },
+  {
+    "company": "M&T Bank (campus)",
+    "title": "2027 Community Branch Management Program - North Central Maryland",
+    "location": "Pikesville, MD",
+    "days": 1,
+    "postedOn": "Posted Yesterday",
+    "url": "https://mtb.wd5.myworkdayjobs.com/campus/job/Pikesville-MD/XMLNAME-2027-Community-Branch-Management-Program---North-Central-Maryland_R92612",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 2/5: 429"
+  },
+  {
+    "company": "M&T Bank (campus)",
+    "title": "2027 Community Branch Management Program -  N. Anne Arundel & Howard County",
+    "location": "Ellicott City, MD",
+    "days": 1,
+    "postedOn": "Posted Yesterday",
+    "url": "https://mtb.wd5.myworkdayjobs.com/campus/job/Ellicott-City-MD/XMLNAME-2027-Community-Branch-Management-Program----N-Anne-Arundel---Howard-County_R92616",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 2/5: 429"
   },
   {
     "company": "BJ's Wholesale Club",
@@ -50,9 +226,9 @@
     "days": 1,
     "postedOn": "Posted Yesterday",
     "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/bjscareers/job/Falls-Church-VA-0351/Overnight-Forklift-Assistant-Manager-Full-Time_R264169",
-    "sourceRefreshStatus": "partial-current",
-    "sourceFailureRuns": 0,
-    "sourceFailure": "page 3/64: 429"
+    "sourceRefreshStatus": "retained-source-error",
+    "sourceFailureRuns": 1,
+    "sourceFailure": "initial request: 429"
   },
   {
     "company": "BJ's Wholesale Club",
@@ -61,9 +237,9 @@
     "days": 1,
     "postedOn": "Posted Yesterday",
     "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/bjscareers/job/Fredericksburg-VA-0069/Experienced-Member-Sales-Associate-Part-Time_R264167",
-    "sourceRefreshStatus": "partial-current",
-    "sourceFailureRuns": 0,
-    "sourceFailure": "page 3/64: 429"
+    "sourceRefreshStatus": "retained-source-error",
+    "sourceFailureRuns": 1,
+    "sourceFailure": "initial request: 429"
   },
   {
     "company": "BJ's Wholesale Club",
@@ -72,9 +248,9 @@
     "days": 1,
     "postedOn": "Posted Yesterday",
     "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/bjscareers/job/Gainesville-VA-0360/Front-Door-Associate-Needed--30-Hours-_R264165",
-    "sourceRefreshStatus": "partial-current",
-    "sourceFailureRuns": 0,
-    "sourceFailure": "page 3/64: 429"
+    "sourceRefreshStatus": "retained-source-error",
+    "sourceFailureRuns": 1,
+    "sourceFailure": "initial request: 429"
   },
   {
     "company": "BJ's Wholesale Club",
@@ -83,9 +259,9 @@
     "days": 1,
     "postedOn": "Posted Yesterday",
     "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/bjscareers/job/Gainesville-VA-0360/Meat-Clerks-Needed-30-Hours-_R264163",
-    "sourceRefreshStatus": "partial-current",
-    "sourceFailureRuns": 0,
-    "sourceFailure": "page 3/64: 429"
+    "sourceRefreshStatus": "retained-source-error",
+    "sourceFailureRuns": 1,
+    "sourceFailure": "initial request: 429"
   },
   {
     "company": "Comcast",
@@ -95,8 +271,19 @@
     "postedOn": "Posted Yesterday",
     "url": "https://comcast.wd115.myworkdayjobs.com/comcast_careers/job/MD---Silver-Spring-11800-Tech-Rd/Sr-Manager--Human-Resources_R446725-1",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
+    "sourceFailureRuns": 2,
     "sourceFailure": "initial request: 429"
+  },
+  {
+    "company": "SBM Management",
+    "title": "Custodian",
+    "location": "Arlington, VA",
+    "days": 1,
+    "postedOn": "Posted Yesterday",
+    "url": "https://sbmmanagement.wd108.myworkdayjobs.com/sbm/job/Arlington-VA/Custodian_JR109563",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 6/88: 429"
   },
   {
     "company": "Sunrise Senior Living",
@@ -106,8 +293,8 @@
     "postedOn": "Posted Yesterday",
     "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/McLean-VA---Sunrise-of-McLean/Cook_JR128681",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
-    "sourceFailure": "initial request: 429"
+    "sourceFailureRuns": 2,
+    "sourceFailure": "page 5/87: 429"
   },
   {
     "company": "Sunrise Senior Living",
@@ -117,8 +304,8 @@
     "postedOn": "Posted Yesterday",
     "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Bethesda-MD---Sunrise-of-Bethesda/Care-Partner-7-3pm_JR128510",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
-    "sourceFailure": "initial request: 429"
+    "sourceFailureRuns": 2,
+    "sourceFailure": "page 5/87: 429"
   },
   {
     "company": "Comcast",
@@ -128,8 +315,19 @@
     "postedOn": "Posted 2 Days Ago",
     "url": "https://comcast.wd115.myworkdayjobs.com/comcast_careers/job/MD---Gaithersburg-31-Grand-Corner-Ave---Retail-XFR2124/Xfinity-Retail-Sales-Consultant---Bilingual-Spanish-Preferred_R450076",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
+    "sourceFailureRuns": 2,
     "sourceFailure": "initial request: 429"
+  },
+  {
+    "company": "SBM Management",
+    "title": "Custodian",
+    "location": "Owings Mills, MD",
+    "days": 2,
+    "postedOn": "Posted 2 Days Ago",
+    "url": "https://sbmmanagement.wd108.myworkdayjobs.com/sbm/job/Owings-Mills-MD/Custodian_JR109508",
+    "sourceRefreshStatus": "partial-current",
+    "sourceFailureRuns": 0,
+    "sourceFailure": "page 6/88: 429"
   },
   {
     "company": "Sunrise Senior Living",
@@ -139,140 +337,8 @@
     "postedOn": "Posted 2 Days Ago",
     "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/sunrise_ext_careers/job/Arlington-VA---Sunrise-at-Bluemont-Park/Activities-Assistant---Senior-Living_JR131661",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "Housekeeper",
-    "location": "University of Maryland College Park",
-    "days": 2,
-    "postedOn": "Posted 2 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Housekeeper_JR105524",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "Adjunct Instructor",
-    "location": "University of Maryland College Park",
-    "days": 2,
-    "postedOn": "Posted 2 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Adjunct-Instructor_JR105519",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "University Police Officer I - Private, Entry Level",
-    "location": "University of Maryland College Park",
-    "days": 2,
-    "postedOn": "Posted 2 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/University-Police-Officer-I---Private--Entry-Level_JR105515",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "MT Multi Trades Chief III",
-    "location": "University of Maryland College Park",
-    "days": 2,
-    "postedOn": "Posted 2 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/MT-Multi-Trades-Chief-III_JR105520",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "Program Coordinator",
-    "location": "University of Maryland College Park",
-    "days": 3,
-    "postedOn": "Posted 3 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Program-Coordinator_JR105349",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "HPC IT Engineer",
-    "location": "University of Maryland College Park",
-    "days": 3,
-    "postedOn": "Posted 3 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/HPC-IT-Engineer_JR105495",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "Food Service Specialist",
-    "location": "University of Maryland College Park",
-    "days": 3,
-    "postedOn": "Posted 3 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Food-Service-Specialist_JR105504",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "IT Desktop Support Coordinator",
-    "location": "University of Maryland College Park",
-    "days": 3,
-    "postedOn": "Posted 3 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/IT-Desktop-Support-Coordinator_JR105502",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "Groundskeeper Lead",
-    "location": "University of Maryland College Park",
-    "days": 3,
-    "postedOn": "Posted 3 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Groundskeeper-Lead_JR105496",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "Professor & Associate Dean",
-    "location": "University of Maryland College Park",
-    "days": 3,
-    "postedOn": "Posted 3 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Professor---Associate-Dean_JR104541",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "Senior Executive Chef",
-    "location": "University of Maryland College Park",
-    "days": 3,
-    "postedOn": "Posted 3 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Senior-Executive-Chef_JR104324",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "Res Life Embedded Clinician",
-    "location": "University of Maryland College Park",
-    "days": 3,
-    "postedOn": "Posted 3 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Res-Life-Embedded-Clinician_JR105486",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
+    "sourceFailureRuns": 2,
+    "sourceFailure": "page 5/87: 429"
   },
   {
     "company": "M&T Bank (campus)",
@@ -282,8 +348,8 @@
     "postedOn": "Posted 5 Days Ago",
     "url": "https://mtb.wd5.myworkdayjobs.com/campus/job/Baltimore-MD/XMLNAME-2027-Summer-Executive-Associate-Program---Community-Banking_R92465",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 2,
-    "sourceFailure": "initial request: 429"
+    "sourceFailureRuns": 3,
+    "sourceFailure": "page 2/5: 429"
   },
   {
     "company": "Element Fleet Management",
@@ -293,7 +359,7 @@
     "postedOn": "Posted 5 Days Ago",
     "url": "https://elementfleet.wd3.myworkdayjobs.com/external_career_site/job/Baltimore/BSE-Quality-Assurance-Analyst_R106032",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
+    "sourceFailureRuns": 2,
     "sourceFailure": "initial request: 429"
   },
   {
@@ -304,62 +370,7 @@
     "postedOn": "Posted 5 Days Ago",
     "url": "https://elementfleet.wd3.myworkdayjobs.com/external_career_site/job/Baltimore/Billing-Business-Analyst_R106031",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "CEE Grants Specialist",
-    "location": "University of Maryland College Park",
-    "days": 6,
-    "postedOn": "Posted 6 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/CEE-Grants-Specialist_JR105415",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "Post-Doctoral Associate",
-    "location": "University of Maryland College Park",
-    "days": 6,
-    "postedOn": "Posted 6 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Post-Doctoral-Associate_JR105428",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "Industrial Security Administrator",
-    "location": "University of Maryland College Park",
-    "days": 6,
-    "postedOn": "Posted 6 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Industrial-Security-Administrator_JR105480-1",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "Housekeeper",
-    "location": "University of Maryland College Park",
-    "days": 6,
-    "postedOn": "Posted 6 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Housekeeper_JR105452",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "University of Maryland",
-    "title": "Plumber",
-    "location": "University of Maryland College Park",
-    "days": 6,
-    "postedOn": "Posted 6 Days Ago",
-    "url": "https://umd.wd1.myworkdayjobs.com/umcp/job/University-of-Maryland-College-Park/Plumber_JR105497-1",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 6,
+    "sourceFailureRuns": 2,
     "sourceFailure": "initial request: 429"
   },
   {
@@ -370,7 +381,7 @@
     "postedOn": "Posted 8 Days Ago",
     "url": "https://elementfleet.wd3.myworkdayjobs.com/external_career_site/job/Baltimore/Sales-Tax-Analyst_R106022",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
+    "sourceFailureRuns": 2,
     "sourceFailure": "initial request: 429"
   },
   {
@@ -381,7 +392,7 @@
     "postedOn": "Posted 9 Days Ago",
     "url": "https://elementfleet.wd3.myworkdayjobs.com/external_career_site/job/Baltimore/Senior-Accountant_R106014",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
+    "sourceFailureRuns": 2,
     "sourceFailure": "initial request: 429"
   },
   {
@@ -392,7 +403,7 @@
     "postedOn": "Posted 9 Days Ago",
     "url": "https://elementfleet.wd3.myworkdayjobs.com/external_career_site/job/Baltimore/Sr-Finance-Process-Excellence---Automation-Analyst_R105972",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
+    "sourceFailureRuns": 2,
     "sourceFailure": "initial request: 429"
   },
   {
@@ -403,19 +414,8 @@
     "postedOn": "Posted 18 Days Ago",
     "url": "https://mtb.wd5.myworkdayjobs.com/campus/job/Falls-Church-VA/XMLNAME-2027-Management-Development-Program---Wealth-Management--US-Markets--Falls-Church--VA-_R89071",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 5,
-    "sourceFailure": "initial request: 429"
-  },
-  {
-    "company": "Medifast",
-    "title": "Industrial Maintenance Technician",
-    "location": "Owings Mills",
-    "days": 29,
-    "postedOn": "Posted 29 Days Ago",
-    "url": "https://medifastinc.wd108.myworkdayjobs.com/medifast/job/Owings-Mills/Electro-Mechanical-Tech-I_JR100127",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
-    "sourceFailure": "initial request: 429"
+    "sourceFailureRuns": 6,
+    "sourceFailure": "page 2/5: 429"
   },
   {
     "company": "American Pest",
@@ -425,7 +425,7 @@
     "postedOn": "Posted 30+ Days Ago",
     "url": "https://anticimexinc.wd1.myworkdayjobs.com/american_pest_management_external_careers/job/Owings-Mills/Pest-Control-Technician_R-8759",
     "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
+    "sourceFailureRuns": 2,
     "sourceFailure": "initial request: 429"
   },
   {
@@ -435,9 +435,17 @@
     "days": 30,
     "postedOn": "Posted 30+ Days Ago",
     "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/bjscareers/job/Mechanicsville-VA-0139/Club-Manager_R236146",
-    "sourceRefreshStatus": "partial-current",
-    "sourceFailureRuns": 0,
-    "sourceFailure": "page 3/64: 429"
+    "sourceRefreshStatus": "retained-source-error",
+    "sourceFailureRuns": 1,
+    "sourceFailure": "initial request: 429"
+  },
+  {
+    "company": "Medifast",
+    "title": "Industrial Maintenance Technician",
+    "location": "Owings Mills",
+    "days": 30,
+    "postedOn": "Posted 30+ Days Ago",
+    "url": "https://medifastinc.wd108.myworkdayjobs.com/medifast/job/Owings-Mills/Electro-Mechanical-Tech-I_JR100127"
   },
   {
     "company": "Medifast",
@@ -445,10 +453,7 @@
     "location": "Havre de Grace, MD",
     "days": 30,
     "postedOn": "Posted 30+ Days Ago",
-    "url": "https://medifastinc.wd108.myworkdayjobs.com/medifast/job/Havre-de-Grace-MD/Fulfillment-Team-Lead_JR100156",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
-    "sourceFailure": "initial request: 429"
+    "url": "https://medifastinc.wd108.myworkdayjobs.com/medifast/job/Havre-de-Grace-MD/Fulfillment-Team-Lead_JR100156"
   },
   {
     "company": "Medifast",
@@ -456,10 +461,16 @@
     "location": "Havre de Grace, MD",
     "days": 30,
     "postedOn": "Posted 30+ Days Ago",
-    "url": "https://medifastinc.wd108.myworkdayjobs.com/medifast/job/Havre-de-Grace-MD/Director--Fulfillment-Operations_JR100146",
-    "sourceRefreshStatus": "retained-source-error",
-    "sourceFailureRuns": 1,
-    "sourceFailure": "initial request: 429"
+    "url": "https://medifastinc.wd108.myworkdayjobs.com/medifast/job/Havre-de-Grace-MD/Director--Fulfillment-Operations_JR100146"
+  },
+  {
+    "company": "UMBC",
+    "title": "Volunteer Coordinator",
+    "location": "UMBC Campus, MD",
+    "days": null,
+    "postedOn": null,
+    "url": "https://listings.umbc.edu/cw/en-us/job/495462/volunteer-coordinator",
+    "source": "official university board"
   },
   {
     "company": "UMBC",
@@ -594,15 +605,6 @@
     "days": null,
     "postedOn": null,
     "url": "https://listings.umbc.edu/cw/en-us/job/495402/enterprise-projects-and-compliance-manager-project-manager",
-    "source": "official university board"
-  },
-  {
-    "company": "UMBC",
-    "title": "Community Director",
-    "location": "UMBC Campus, MD",
-    "days": null,
-    "postedOn": null,
-    "url": "https://listings.umbc.edu/cw/en-us/job/495419/community-director",
     "source": "official university board"
   },
   {

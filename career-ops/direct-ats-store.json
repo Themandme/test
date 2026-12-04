@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:32:21.611Z",
+  "generatedAt": "2026-12-04T19:44:53.344Z",
   "scope": "Official non-Workday ATS boards; 10-mile town-centre proxy around Owings Mills",
   "maxFailedRefreshRuns": 3,
   "sourceHealth": [
@@ -7,7 +7,7 @@
       "name": "JMS Celebree School",
       "provider": "bamboohr",
       "status": "success",
-      "fetched": 11,
+      "fetched": 9,
       "kept": 4
     },
     {
@@ -28,7 +28,7 @@
       "name": "Curaleaf",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 251,
+      "fetched": 244,
       "kept": 0
     },
     {
@@ -42,21 +42,21 @@
       "name": "Cellular Sales",
       "provider": "icims",
       "status": "success",
-      "fetched": 989,
+      "fetched": 986,
       "kept": 0
     },
     {
       "name": "Crash Champions",
       "provider": "icims",
       "status": "success",
-      "fetched": 42,
+      "fetched": 44,
       "kept": 0
     },
     {
       "name": "Dewberry",
       "provider": "icims",
       "status": "success",
-      "fetched": 533,
+      "fetched": 528,
       "kept": 0
     },
     {
@@ -70,14 +70,14 @@
       "name": "FutureCare",
       "provider": "icims",
       "status": "success",
-      "fetched": 170,
+      "fetched": 173,
       "kept": 0
     },
     {
       "name": "Marvin",
       "provider": "icims",
       "status": "success",
-      "fetched": 78,
+      "fetched": 79,
       "kept": 2
     },
     {
@@ -85,13 +85,13 @@
       "provider": "icims",
       "status": "success",
       "fetched": 600,
-      "kept": 4
+      "kept": 5
     },
     {
       "name": "Bartlett Tree Experts",
       "provider": "icims",
       "status": "success",
-      "fetched": 485,
+      "fetched": 490,
       "kept": 3
     },
     {
@@ -105,14 +105,14 @@
       "name": "Mainspring Recovery",
       "provider": "rippling",
       "status": "success",
-      "fetched": 16,
+      "fetched": 17,
       "kept": 0
     },
     {
       "name": "Nexplore",
       "provider": "rippling",
       "status": "success",
-      "fetched": 91,
+      "fetched": 97,
       "kept": 0
     },
     {
@@ -126,8 +126,8 @@
       "name": "America's Best",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 927,
-      "kept": 0
+      "fetched": 932,
+      "kept": 1
     },
     {
       "name": "Domino's",
@@ -140,18 +140,60 @@
       "name": "Public Storage",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 559,
+      "fetched": 558,
       "kept": 2
     },
     {
       "name": "Sonic Automotive",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 302,
+      "fetched": 321,
       "kept": 4
     }
   ],
   "jobs": [
+    {
+      "company": "Marvin",
+      "title": "Retail Brand Ambassador - Lead Generator",
+      "url": "https://infinity-jobs-marvin.icims.com/jobs/13486/retail-brand-ambassador---lead-generator/job",
+      "location": "US-MD-Glen Burnie, MD | US-MD-Hanover | US-MD-Elkridge | US-MD-Glen Burnie, MD | US-MD-Owings Mills | US-MD-Baltimore",
+      "postedAtMs": 1796360400000,
+      "datePosted": "2026-12-04T05:00:00.000Z",
+      "days": 0,
+      "salary": null,
+      "source": "Direct ATS (icims)",
+      "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
+    {
+      "company": "Marvin",
+      "title": "Retail Brand Ambassador - Lead Generator",
+      "url": "https://infinity-jobs-marvin.icims.com/jobs/13485/retail-brand-ambassador---lead-generator/job",
+      "location": "US-MD-Baltimore | US-MD-Hanover | US-MD-Elkridge | US-MD-Glen Burnie, MD | US-MD-Owings Mills",
+      "postedAtMs": 1796360400000,
+      "datePosted": "2026-12-04T05:00:00.000Z",
+      "days": 0,
+      "salary": null,
+      "source": "Direct ATS (icims)",
+      "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
+    {
+      "company": "OSL Retail Services",
+      "title": "Wireless Retail Sales Associate - W3434",
+      "url": "https://uscareers-oslrs.icims.com/jobs/107210/wireless-retail-sales-associate---w3434/job",
+      "location": "US-IL-WOODSTOCK",
+      "postedAtMs": 1796274000000,
+      "datePosted": "2026-12-03T05:00:00.000Z",
+      "days": 1,
+      "salary": null,
+      "source": "Direct ATS (icims)",
+      "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
     {
       "company": "OSL Retail Services",
       "title": "Wireless Sales Manager - W2647",
@@ -159,7 +201,7 @@
       "location": "US-VA-WOODSTOCK",
       "postedAtMs": 1796101200000,
       "datePosted": "2026-12-01T05:00:00.000Z",
-      "days": 2,
+      "days": 3,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
@@ -173,7 +215,7 @@
       "location": "US-MD-COCKEYSVILLE | US-MD-RANDALLSTOWN | US-MD-WESTMINSTER",
       "postedAtMs": 1796014800000,
       "datePosted": "2026-11-30T05:00:00.000Z",
-      "days": 3,
+      "days": 4,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
@@ -187,7 +229,7 @@
       "location": "US-MD-RANDALLSTOWN",
       "postedAtMs": 1795582800000,
       "datePosted": "2026-11-25T05:00:00.000Z",
-      "days": 8,
+      "days": 9,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
@@ -201,7 +243,7 @@
       "location": "US-MD-Finksburg",
       "postedAtMs": 1795496400000,
       "datePosted": "2026-11-24T05:00:00.000Z",
-      "days": 9,
+      "days": 10,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
@@ -215,7 +257,7 @@
       "location": "US-VA-WOODSTOCK",
       "postedAtMs": 1795410000000,
       "datePosted": "2026-11-23T05:00:00.000Z",
-      "days": 10,
+      "days": 11,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
@@ -229,7 +271,7 @@
       "location": "US-MD-Finksburg",
       "postedAtMs": 1792728000000,
       "datePosted": "2026-10-23T04:00:00.000Z",
-      "days": 41,
+      "days": 42,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
@@ -243,38 +285,10 @@
       "location": "US-MD-Finksburg",
       "postedAtMs": 1792728000000,
       "datePosted": "2026-10-23T04:00:00.000Z",
-      "days": 41,
+      "days": 42,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "Marvin",
-      "title": "Retail Brand Ambassador",
-      "url": "https://infinity-jobs-marvin.icims.com/jobs/11047/retail-brand-ambassador/job",
-      "location": "US-MD-Glen Burnie, MD | US-MD-Hanover | US-MD-Elkridge | US-MD-Glen Burnie, MD | US-MD-Owings Mills | US-MD-Baltimore",
-      "postedAtMs": 1791950400000,
-      "datePosted": "2026-10-14T04:00:00.000Z",
-      "days": 50,
-      "salary": null,
-      "source": "Direct ATS (icims)",
-      "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "Marvin",
-      "title": "Retail Brand Ambassador",
-      "url": "https://infinity-jobs-marvin.icims.com/jobs/11046/retail-brand-ambassador/job",
-      "location": "US-MD-Baltimore | US-MD-Hanover | US-MD-Elkridge | US-MD-Glen Burnie, MD | US-MD-Owings Mills",
-      "postedAtMs": 1791950400000,
-      "datePosted": "2026-10-14T04:00:00.000Z",
-      "days": 50,
-      "salary": null,
-      "source": "Direct ATS (icims)",
-      "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
       "sourceFailureRuns": 0,
       "retainedAfterSourceFailure": false
     },
@@ -429,6 +443,20 @@
       "salary": null,
       "source": "Direct ATS (rippling)",
       "sourceBoard": "rippling:https://ats.rippling.com/wpm-real-estate/jobs",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
+    {
+      "company": "America's Best",
+      "title": "Sales Associate – Optical - Part Time",
+      "url": "https://jobs.smartrecruiters.com/NationalVision1/744000165135569-sales-associate-optical-part-time",
+      "location": "Owings Mills, MD, United States",
+      "postedAtMs": null,
+      "datePosted": null,
+      "days": null,
+      "salary": null,
+      "source": "Direct ATS (smartrecruiters)",
+      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/NationalVision1",
       "sourceFailureRuns": 0,
       "retainedAfterSourceFailure": false
     },
