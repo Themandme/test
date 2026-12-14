@@ -1,6 +1,6 @@
 # Unified local and remote job search
 
-_Updated 2026-12-13 03:00 UTC · 668 deduplicated openings_
+_Updated 2026-12-14 02:32 UTC · 668 deduplicated openings_
 
 30-mile Owings Mills core plus clearly flagged Baltimore-area government and university boards, and nationwide U.S. remote jobs posted within the last 24 hours with published salary floors above $55,000. State-restricted remote listings are excluded. Official/direct listings replace aggregator duplicates without collapsing separate locations or requisitions. Scores prioritize plausible qualifications, interview likelihood, pay, career value, recency, and low overqualification risk; older standing recruitments and likely advanced classifications are demoted.
 
@@ -10,7 +10,7 @@ _Updated 2026-12-13 03:00 UTC · 668 deduplicated openings_
 |---|---|---|
 | HiringCafe local | expired-cache | 2026-09-07T05:46:39.355Z |
 | HiringCafe remote | unavailable | never |
-| Other direct ATS boards | 21 healthy / 0 failed | 2026-12-13T02:59:47.556Z |
+| Other direct ATS boards | 21 healthy / 0 failed | 2026-12-14T02:31:32.105Z |
 
 ## Sources
 
@@ -77,7 +77,6 @@ _Updated 2026-12-13 03:00 UTC · 668 deduplicated openings_
 | 73 | Community College of Baltimore County | [Programmer Analyst I and II (Database Administration)](https://www.governmentjobs.com/careers/ccbcmd/jobs/5495791/programmer-analyst-i-and-ii-database-administration) | Catonsville, MD | $79k–$145k/yr | County/city NEOGOV | Professional | level II experience check; older continuous/standing recruitment |
 | 72 | Baltimore County Government | [Correctional Heating and Air Conditioning Mechanic](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5450162/correctional-heating-and-air-conditioning-mechanic) | Towson, MD | $27.20–$34.65/hr | County/city NEOGOV | Review | — |
 | 72 | Baltimore County Government | [Heating and Air Conditioning Mechanic I](https://www.governmentjobs.com/careers/baltimorecounty/jobs/4976435/heating-and-air-conditioning-mechanic-i) | Various locations throughout Baltimore County, MD | $22.65–$25.98/hr | County/city NEOGOV | Review | — |
-| 72 | Baltimore County Government | [Language Resources Coordinator - Non-Merit](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5574419/language-resources-coordinator-non-merit) | Towson, MD | $56k–$75k/yr | County/city NEOGOV | Review | — |
 | 72 | Baltimore County Government | [Contract Specialist - Non-Merit](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5559996/contract-specialist-non-merit) | Towson, MD | $49.35–$64.39/hr | County/city NEOGOV | Review | — |
 | 72 | Howard County Government | [Correctional Dietary Officer - Corrections](https://www.governmentjobs.com/careers/howardcounty/jobs/5510577/correctional-dietary-officer-corrections) | Jessup, MD | $59k–$105k/yr | County/city NEOGOV | Review | — |
 | 72 | M-NCPPC | [Special Events Operations Coordinator](https://www.governmentjobs.com/careers/mncppc/jobs/5573419/special-events-operations-coordinator) | Gaithersburg, MD | $20.67–$32.04/hr | County/city NEOGOV | Review | — |
@@ -86,11 +85,12 @@ _Updated 2026-12-13 03:00 UTC · 668 deduplicated openings_
 | 72 | OSL Retail Services | [Wireless Retail Sales Associate - W3804](https://uscareers-oslrs.icims.com/jobs/105226/wireless-retail-sales-associate---w3804/job) | US-MD-RANDALLSTOWN | — | Direct ATS (icims) | Customer service | pay undisclosed |
 | 72 | OSL Retail Services | [Wireless Retail Sales Associate - W2647](https://uscareers-oslrs.icims.com/jobs/105104/wireless-retail-sales-associate---w2647/job) | US-VA-WOODSTOCK | — | Direct ATS (icims) | Customer service | pay undisclosed |
 | 72 | T. Rowe Price | [Retail Investment Services Associate](https://troweprice.wd5.myworkdayjobs.com/troweprice/job/Owings-Mills-MD/Retail-Investment-Services-Associate_84347-1) | Owings Mills, MD | — | Direct employer board | Customer service | pay undisclosed |
+| 71 | Baltimore County Government | [Language Resources Coordinator - Non-Merit](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5574419/language-resources-coordinator-non-merit) | Towson, MD | $56k–$75k/yr | County/city NEOGOV | Review | — |
 | 71 | Baltimore County Government | [Geographic Information System Specialist I](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5572438/geographic-information-system-specialist-i) | Towson, MD | $53k–$61k/yr | County/city NEOGOV | Review | — |
 | 71 | State of Maryland — Comptroller of Maryland | [REVENUE EXAMINER I (Comptroller of Maryland)](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=000123&R3=0008) | Allegany Anne Arundel Baltimore City Baltimore County Charles Frederick Harford Montgomery Prince George's Washington County Wicomico | $49k–$78k/yr | State of Maryland JobAps | Review | regional/public board—not exact-radius verified |
 | 71 | State of Maryland — MD Institute for Emergency Medical Svcs Systems | [EMS Associate Regional Administrator](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=004419&R3=0001) | Baltimore City | $63k–$100k/yr | State of Maryland JobAps | Review | regional/public board—not exact-radius verified |
-| 71 | Howard County Government | [Engineering Support Technician I - Public Works, Bureau of Environmental Services/Operations](https://www.governmentjobs.com/careers/howardcounty/jobs/5548143/engineering-support-technician-i-public-works-bureau-of-environmental-services) | Marriottsville, MD | $51k–$99k/yr | County/city NEOGOV | Review | — |
 | 71 | State of Maryland — DPSCS-Central Booking & Intake Facility | [CORRECTIONAL SUPPLY OFFICER I](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=004091&R3=0006) | Baltimore City | $54k/yr | State of Maryland JobAps | Review | regional/public board—not exact-radius verified |
+| 71 | Howard County Government | [Engineering Support Technician I - Public Works, Bureau of Environmental Services/Operations](https://www.governmentjobs.com/careers/howardcounty/jobs/5548143/engineering-support-technician-i-public-works-bureau-of-environmental-services) | Marriottsville, MD | $51k–$99k/yr | County/city NEOGOV | Review | — |
 | 71 | State of Maryland — DPSCS OSEC Administrative Services | [Employee Relations Unit Management Advocate (PSCS Management Advocate I)](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=006907&R3=0003) | Baltimore City | $72k–$113k/yr | State of Maryland JobAps | Review | regional/public board—not exact-radius verified |
 | 71 | State of Maryland — Commission on Civil Rights | [CIVIL RIGHTS OFFICER I](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=001741&R3=0003) | Baltimore City | $56k–$88k/yr | State of Maryland JobAps | Review | regional/public board—not exact-radius verified |
 | 71 | State of Maryland — MIL Administrative Headquarters | [AGENCY BUDGET SPECIALIST I](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=000986&R3=0009) | Baltimore City | $59k–$94k/yr | State of Maryland JobAps | Review | regional/public board—not exact-radius verified |
