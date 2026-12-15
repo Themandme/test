@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:31:32.105Z",
+  "generatedAt": "2026-12-15T08:43:53.355Z",
   "scope": "Official non-Workday ATS boards; 10-mile town-centre proxy around Owings Mills",
   "maxFailedRefreshRuns": 3,
   "sourceHealth": [
@@ -7,8 +7,8 @@
       "name": "JMS Celebree School",
       "provider": "bamboohr",
       "status": "success",
-      "fetched": 9,
-      "kept": 4
+      "fetched": 8,
+      "kept": 2
     },
     {
       "name": "STEPS Behavioral Health",
@@ -28,35 +28,35 @@
       "name": "Curaleaf",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 231,
+      "fetched": 224,
       "kept": 0
     },
     {
       "name": "Mercer Advisors",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 99,
+      "fetched": 98,
       "kept": 0
     },
     {
       "name": "Cellular Sales",
       "provider": "icims",
       "status": "success",
-      "fetched": 979,
+      "fetched": 978,
       "kept": 0
     },
     {
       "name": "Crash Champions",
       "provider": "icims",
       "status": "success",
-      "fetched": 43,
+      "fetched": 40,
       "kept": 0
     },
     {
       "name": "Dewberry",
       "provider": "icims",
       "status": "success",
-      "fetched": 530,
+      "fetched": 525,
       "kept": 0
     },
     {
@@ -70,14 +70,14 @@
       "name": "FutureCare",
       "provider": "icims",
       "status": "success",
-      "fetched": 176,
+      "fetched": 172,
       "kept": 0
     },
     {
       "name": "Marvin",
       "provider": "icims",
       "status": "success",
-      "fetched": 79,
+      "fetched": 78,
       "kept": 2
     },
     {
@@ -85,13 +85,13 @@
       "provider": "icims",
       "status": "success",
       "fetched": 600,
-      "kept": 5
+      "kept": 4
     },
     {
       "name": "Bartlett Tree Experts",
       "provider": "icims",
       "status": "success",
-      "fetched": 494,
+      "fetched": 492,
       "kept": 2
     },
     {
@@ -112,7 +112,7 @@
       "name": "Nexplore",
       "provider": "rippling",
       "status": "success",
-      "fetched": 136,
+      "fetched": 151,
       "kept": 0
     },
     {
@@ -126,28 +126,28 @@
       "name": "America's Best",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 930,
-      "kept": 1
+      "fetched": 931,
+      "kept": 2
     },
     {
       "name": "Domino's",
       "provider": "smartrecruiters",
       "status": "success",
       "fetched": 5000,
-      "kept": 5
+      "kept": 4
     },
     {
       "name": "Public Storage",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 498,
+      "fetched": 497,
       "kept": 2
     },
     {
       "name": "Sonic Automotive",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 309,
+      "fetched": 313,
       "kept": 4
     }
   ],
@@ -159,7 +159,7 @@
       "location": "US-MD-Finksburg",
       "postedAtMs": 1796965200000,
       "datePosted": "2026-12-11T05:00:00.000Z",
-      "days": 2,
+      "days": 4,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
@@ -173,7 +173,7 @@
       "location": "US-MD-Glen Burnie, MD | US-MD-Hanover | US-MD-Elkridge | US-MD-Glen Burnie, MD | US-MD-Owings Mills | US-MD-Baltimore",
       "postedAtMs": 1796360400000,
       "datePosted": "2026-12-04T05:00:00.000Z",
-      "days": 9,
+      "days": 11,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
@@ -187,7 +187,7 @@
       "location": "US-MD-Baltimore | US-MD-Hanover | US-MD-Elkridge | US-MD-Glen Burnie, MD | US-MD-Owings Mills",
       "postedAtMs": 1796360400000,
       "datePosted": "2026-12-04T05:00:00.000Z",
-      "days": 9,
+      "days": 11,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
@@ -201,20 +201,6 @@
       "location": "US-IL-WOODSTOCK",
       "postedAtMs": 1796274000000,
       "datePosted": "2026-12-03T05:00:00.000Z",
-      "days": 10,
-      "salary": null,
-      "source": "Direct ATS (icims)",
-      "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "OSL Retail Services",
-      "title": "Wireless Sales Manager - W2647",
-      "url": "https://uscareers-oslrs.icims.com/jobs/105463/wireless-sales-manager---w2647/job",
-      "location": "US-VA-WOODSTOCK",
-      "postedAtMs": 1796101200000,
-      "datePosted": "2026-12-01T05:00:00.000Z",
       "days": 12,
       "salary": null,
       "source": "Direct ATS (icims)",
@@ -229,7 +215,7 @@
       "location": "US-MD-COCKEYSVILLE | US-MD-RANDALLSTOWN | US-MD-WESTMINSTER",
       "postedAtMs": 1796014800000,
       "datePosted": "2026-11-30T05:00:00.000Z",
-      "days": 13,
+      "days": 15,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
@@ -243,7 +229,7 @@
       "location": "US-MD-RANDALLSTOWN",
       "postedAtMs": 1795582800000,
       "datePosted": "2026-11-25T05:00:00.000Z",
-      "days": 18,
+      "days": 20,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
@@ -257,7 +243,7 @@
       "location": "US-VA-WOODSTOCK",
       "postedAtMs": 1795410000000,
       "datePosted": "2026-11-23T05:00:00.000Z",
-      "days": 20,
+      "days": 22,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
@@ -271,38 +257,10 @@
       "location": "US-MD-Finksburg",
       "postedAtMs": 1792728000000,
       "datePosted": "2026-10-23T04:00:00.000Z",
-      "days": 51,
+      "days": 53,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "JMS Celebree School",
-      "title": "Celebree School of Owings Mills - Now Hiring FT - Teacher for Infants (A)",
-      "url": "https://celebreeny.bamboohr.com/careers/92",
-      "location": "Owings mills, Maryland",
-      "postedAtMs": null,
-      "datePosted": null,
-      "days": null,
-      "salary": null,
-      "source": "Direct ATS (bamboohr)",
-      "sourceBoard": "bamboohr:https://celebreeny.bamboohr.com/careers",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "JMS Celebree School",
-      "title": "Celebree School of Owings Mills is looking for top-quality Teacher Aides!",
-      "url": "https://celebreeny.bamboohr.com/careers/101",
-      "location": "Owings mills, Maryland",
-      "postedAtMs": null,
-      "datePosted": null,
-      "days": null,
-      "salary": null,
-      "source": "Direct ATS (bamboohr)",
-      "sourceBoard": "bamboohr:https://celebreeny.bamboohr.com/careers",
       "sourceFailureRuns": 0,
       "retainedAfterSourceFailure": false
     },
@@ -420,6 +378,20 @@
     },
     {
       "company": "America's Best",
+      "title": "Assistant Manager - Optical",
+      "url": "https://jobs.smartrecruiters.com/NationalVision1/744000167012629-assistant-manager-optical",
+      "location": "Woodstock, GA, United States",
+      "postedAtMs": null,
+      "datePosted": null,
+      "days": null,
+      "salary": null,
+      "source": "Direct ATS (smartrecruiters)",
+      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/NationalVision1",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
+    {
+      "company": "America's Best",
       "title": "Sales Associate – Optical - Part Time",
       "url": "https://jobs.smartrecruiters.com/NationalVision1/744000165135569-sales-associate-optical-part-time",
       "location": "Owings Mills, MD, United States",
@@ -479,20 +451,6 @@
       "title": "Customer Service Rep(09185) - 701 S. Eastwood Dr.",
       "url": "https://jobs.smartrecruiters.com/Dominos/744000166346755-customer-service-rep-09185-701-s-eastwood-dr",
       "location": "Woodstock, IL, United States",
-      "postedAtMs": null,
-      "datePosted": null,
-      "days": null,
-      "salary": null,
-      "source": "Direct ATS (smartrecruiters)",
-      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/Dominos",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "Domino's",
-      "title": "Assistant Manager(04125)",
-      "url": "https://jobs.smartrecruiters.com/Dominos/744000166343347-assistant-manager-04125",
-      "location": "Woodstock, GA, United States",
       "postedAtMs": null,
       "datePosted": null,
       "days": null,
