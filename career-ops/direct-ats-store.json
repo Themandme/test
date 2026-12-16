@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:43:53.355Z",
+  "generatedAt": "2026-12-16T05:05:29.080Z",
   "scope": "Official non-Workday ATS boards; 10-mile town-centre proxy around Owings Mills",
   "maxFailedRefreshRuns": 3,
   "sourceHealth": [
@@ -7,8 +7,8 @@
       "name": "JMS Celebree School",
       "provider": "bamboohr",
       "status": "success",
-      "fetched": 8,
-      "kept": 2
+      "fetched": 10,
+      "kept": 3
     },
     {
       "name": "STEPS Behavioral Health",
@@ -28,14 +28,14 @@
       "name": "Curaleaf",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 224,
+      "fetched": 214,
       "kept": 0
     },
     {
       "name": "Mercer Advisors",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 98,
+      "fetched": 100,
       "kept": 0
     },
     {
@@ -49,14 +49,14 @@
       "name": "Crash Champions",
       "provider": "icims",
       "status": "success",
-      "fetched": 40,
+      "fetched": 38,
       "kept": 0
     },
     {
       "name": "Dewberry",
       "provider": "icims",
       "status": "success",
-      "fetched": 525,
+      "fetched": 524,
       "kept": 0
     },
     {
@@ -70,7 +70,7 @@
       "name": "FutureCare",
       "provider": "icims",
       "status": "success",
-      "fetched": 172,
+      "fetched": 174,
       "kept": 0
     },
     {
@@ -91,7 +91,7 @@
       "name": "Bartlett Tree Experts",
       "provider": "icims",
       "status": "success",
-      "fetched": 492,
+      "fetched": 494,
       "kept": 2
     },
     {
@@ -105,28 +105,28 @@
       "name": "Mainspring Recovery",
       "provider": "rippling",
       "status": "success",
-      "fetched": 15,
+      "fetched": 13,
       "kept": 0
     },
     {
       "name": "Nexplore",
       "provider": "rippling",
       "status": "success",
-      "fetched": 151,
+      "fetched": 154,
       "kept": 0
     },
     {
       "name": "WPM Real Estate Management",
       "provider": "rippling",
       "status": "success",
-      "fetched": 16,
+      "fetched": 17,
       "kept": 4
     },
     {
       "name": "America's Best",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 931,
+      "fetched": 918,
       "kept": 2
     },
     {
@@ -134,20 +134,20 @@
       "provider": "smartrecruiters",
       "status": "success",
       "fetched": 5000,
-      "kept": 4
+      "kept": 1
     },
     {
       "name": "Public Storage",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 497,
+      "fetched": 494,
       "kept": 2
     },
     {
       "name": "Sonic Automotive",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 313,
+      "fetched": 323,
       "kept": 4
     }
   ],
@@ -159,7 +159,7 @@
       "location": "US-MD-Finksburg",
       "postedAtMs": 1796965200000,
       "datePosted": "2026-12-11T05:00:00.000Z",
-      "days": 4,
+      "days": 5,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
@@ -173,7 +173,7 @@
       "location": "US-MD-Glen Burnie, MD | US-MD-Hanover | US-MD-Elkridge | US-MD-Glen Burnie, MD | US-MD-Owings Mills | US-MD-Baltimore",
       "postedAtMs": 1796360400000,
       "datePosted": "2026-12-04T05:00:00.000Z",
-      "days": 11,
+      "days": 12,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
@@ -187,7 +187,7 @@
       "location": "US-MD-Baltimore | US-MD-Hanover | US-MD-Elkridge | US-MD-Glen Burnie, MD | US-MD-Owings Mills",
       "postedAtMs": 1796360400000,
       "datePosted": "2026-12-04T05:00:00.000Z",
-      "days": 11,
+      "days": 12,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
@@ -201,7 +201,7 @@
       "location": "US-IL-WOODSTOCK",
       "postedAtMs": 1796274000000,
       "datePosted": "2026-12-03T05:00:00.000Z",
-      "days": 12,
+      "days": 13,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
@@ -215,7 +215,7 @@
       "location": "US-MD-COCKEYSVILLE | US-MD-RANDALLSTOWN | US-MD-WESTMINSTER",
       "postedAtMs": 1796014800000,
       "datePosted": "2026-11-30T05:00:00.000Z",
-      "days": 15,
+      "days": 16,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
@@ -229,7 +229,7 @@
       "location": "US-MD-RANDALLSTOWN",
       "postedAtMs": 1795582800000,
       "datePosted": "2026-11-25T05:00:00.000Z",
-      "days": 20,
+      "days": 21,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
@@ -243,7 +243,7 @@
       "location": "US-VA-WOODSTOCK",
       "postedAtMs": 1795410000000,
       "datePosted": "2026-11-23T05:00:00.000Z",
-      "days": 22,
+      "days": 23,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
@@ -257,7 +257,7 @@
       "location": "US-MD-Finksburg",
       "postedAtMs": 1792728000000,
       "datePosted": "2026-10-23T04:00:00.000Z",
-      "days": 53,
+      "days": 54,
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
@@ -266,8 +266,8 @@
     },
     {
       "company": "JMS Celebree School",
-      "title": "Celebree School of Owings Mills - Now Hiring FT - Teacher for Preschool 2B",
-      "url": "https://celebreeny.bamboohr.com/careers/107",
+      "title": "Celebree School of Owings Mills - Now Hiring FT - Teacher for Infants (A)",
+      "url": "https://celebreeny.bamboohr.com/careers/92",
       "location": "Owings mills, Maryland",
       "postedAtMs": null,
       "datePosted": null,
@@ -280,8 +280,22 @@
     },
     {
       "company": "JMS Celebree School",
-      "title": "Van Driver- Owings Mills",
-      "url": "https://celebreeny.bamboohr.com/careers/109",
+      "title": "Celebree School of Owings Mills is looking for top-quality Teacher Aides!",
+      "url": "https://celebreeny.bamboohr.com/careers/101",
+      "location": "Owings mills, Maryland",
+      "postedAtMs": null,
+      "datePosted": null,
+      "days": null,
+      "salary": null,
+      "source": "Direct ATS (bamboohr)",
+      "sourceBoard": "bamboohr:https://celebreeny.bamboohr.com/careers",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
+    {
+      "company": "JMS Celebree School",
+      "title": "Celebree School of Owings Mills - Now Hiring FT - Teacher for Preschool 2B",
+      "url": "https://celebreeny.bamboohr.com/careers/107",
       "location": "Owings mills, Maryland",
       "postedAtMs": null,
       "datePosted": null,
@@ -408,48 +422,6 @@
       "company": "Domino's",
       "title": "Assistant Manager(09185) - 701 S. Eastwood Dr.",
       "url": "https://jobs.smartrecruiters.com/Dominos/744000166775613-assistant-manager-09185-701-s-eastwood-dr",
-      "location": "Woodstock, IL, United States",
-      "postedAtMs": null,
-      "datePosted": null,
-      "days": null,
-      "salary": null,
-      "source": "Direct ATS (smartrecruiters)",
-      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/Dominos",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "Domino's",
-      "title": "Delivery Driver(09185) - 701 S. Eastwood Dr.",
-      "url": "https://jobs.smartrecruiters.com/Dominos/744000166355173-delivery-driver-09185-701-s-eastwood-dr",
-      "location": "Woodstock, IL, United States",
-      "postedAtMs": null,
-      "datePosted": null,
-      "days": null,
-      "salary": null,
-      "source": "Direct ATS (smartrecruiters)",
-      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/Dominos",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "Domino's",
-      "title": "Delivery Driver(04125)",
-      "url": "https://jobs.smartrecruiters.com/Dominos/744000166342496-delivery-driver-04125",
-      "location": "Woodstock, GA, United States",
-      "postedAtMs": null,
-      "datePosted": null,
-      "days": null,
-      "salary": null,
-      "source": "Direct ATS (smartrecruiters)",
-      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/Dominos",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "Domino's",
-      "title": "Customer Service Rep(09185) - 701 S. Eastwood Dr.",
-      "url": "https://jobs.smartrecruiters.com/Dominos/744000166346755-customer-service-rep-09185-701-s-eastwood-dr",
       "location": "Woodstock, IL, United States",
       "postedAtMs": null,
       "datePosted": null,
