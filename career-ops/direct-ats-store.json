@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:19:51.975Z",
+  "generatedAt": "2026-12-17T17:15:30.687Z",
   "scope": "Official non-Workday ATS boards; 10-mile town-centre proxy around Owings Mills",
   "maxFailedRefreshRuns": 3,
   "sourceHealth": [
@@ -28,71 +28,71 @@
       "name": "Curaleaf",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 212,
+      "fetched": 204,
       "kept": 0
     },
     {
       "name": "Mercer Advisors",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 103,
+      "fetched": 104,
       "kept": 0
     },
     {
       "name": "Cellular Sales",
       "provider": "icims",
-      "status": "success",
-      "fetched": 978,
-      "kept": 0
+      "status": "failed",
+      "reason": "HTTP 520 Unknown",
+      "retained": 0
     },
     {
       "name": "Crash Champions",
       "provider": "icims",
-      "status": "success",
-      "fetched": 37,
-      "kept": 0
+      "status": "failed",
+      "reason": "This operation was aborted",
+      "retained": 0
     },
     {
       "name": "Dewberry",
       "provider": "icims",
-      "status": "success",
-      "fetched": 520,
-      "kept": 0
+      "status": "failed",
+      "reason": "This operation was aborted",
+      "retained": 0
     },
     {
       "name": "Enterprise Mobility",
       "provider": "icims",
-      "status": "success",
-      "fetched": 900,
-      "kept": 0
+      "status": "failed",
+      "reason": "This operation was aborted",
+      "retained": 0
     },
     {
       "name": "FutureCare",
       "provider": "icims",
-      "status": "success",
-      "fetched": 175,
-      "kept": 0
+      "status": "failed",
+      "reason": "HTTP 520 Unknown",
+      "retained": 0
     },
     {
       "name": "Marvin",
       "provider": "icims",
-      "status": "success",
-      "fetched": 78,
-      "kept": 2
+      "status": "failed",
+      "reason": "HTTP 520 Unknown",
+      "retained": 2
     },
     {
       "name": "OSL Retail Services",
       "provider": "icims",
       "status": "failed",
-      "reason": "This operation was aborted",
+      "reason": "HTTP 520 Unknown",
       "retained": 4
     },
     {
       "name": "Bartlett Tree Experts",
       "provider": "icims",
-      "status": "success",
-      "fetched": 494,
-      "kept": 2
+      "status": "failed",
+      "reason": "HTTP 520 Unknown",
+      "retained": 2
     },
     {
       "name": "Footprint Solutions",
@@ -112,7 +112,7 @@
       "name": "Nexplore",
       "provider": "rippling",
       "status": "success",
-      "fetched": 153,
+      "fetched": 160,
       "kept": 0
     },
     {
@@ -126,7 +126,7 @@
       "name": "America's Best",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 927,
+      "fetched": 925,
       "kept": 2
     },
     {
@@ -134,20 +134,20 @@
       "provider": "smartrecruiters",
       "status": "success",
       "fetched": 5000,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Public Storage",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 492,
+      "fetched": 496,
       "kept": 2
     },
     {
       "name": "Sonic Automotive",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 325,
+      "fetched": 320,
       "kept": 4
     }
   ],
@@ -163,8 +163,9 @@
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
+      "sourceFailureRuns": 1,
+      "retainedAfterSourceFailure": true,
+      "sourceFailure": "HTTP 520 Unknown"
     },
     {
       "company": "Marvin",
@@ -177,8 +178,9 @@
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
+      "sourceFailureRuns": 1,
+      "retainedAfterSourceFailure": true,
+      "sourceFailure": "HTTP 520 Unknown"
     },
     {
       "company": "Marvin",
@@ -191,8 +193,9 @@
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
+      "sourceFailureRuns": 1,
+      "retainedAfterSourceFailure": true,
+      "sourceFailure": "HTTP 520 Unknown"
     },
     {
       "company": "OSL Retail Services",
@@ -205,9 +208,9 @@
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 1,
+      "sourceFailureRuns": 2,
       "retainedAfterSourceFailure": true,
-      "sourceFailure": "This operation was aborted"
+      "sourceFailure": "HTTP 520 Unknown"
     },
     {
       "company": "OSL Retail Services",
@@ -220,9 +223,9 @@
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 1,
+      "sourceFailureRuns": 2,
       "retainedAfterSourceFailure": true,
-      "sourceFailure": "This operation was aborted"
+      "sourceFailure": "HTTP 520 Unknown"
     },
     {
       "company": "OSL Retail Services",
@@ -235,9 +238,9 @@
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 1,
+      "sourceFailureRuns": 2,
       "retainedAfterSourceFailure": true,
-      "sourceFailure": "This operation was aborted"
+      "sourceFailure": "HTTP 520 Unknown"
     },
     {
       "company": "OSL Retail Services",
@@ -250,9 +253,9 @@
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 1,
+      "sourceFailureRuns": 2,
       "retainedAfterSourceFailure": true,
-      "sourceFailure": "This operation was aborted"
+      "sourceFailure": "HTTP 520 Unknown"
     },
     {
       "company": "Bartlett Tree Experts",
@@ -265,8 +268,9 @@
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
+      "sourceFailureRuns": 1,
+      "retainedAfterSourceFailure": true,
+      "sourceFailure": "HTTP 520 Unknown"
     },
     {
       "company": "JMS Celebree School",
@@ -405,20 +409,6 @@
       "salary": null,
       "source": "Direct ATS (smartrecruiters)",
       "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/NationalVision1",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "Domino's",
-      "title": "Assistant Manager(09185) - 701 S. Eastwood Dr.",
-      "url": "https://jobs.smartrecruiters.com/Dominos/744000166775613-assistant-manager-09185-701-s-eastwood-dr",
-      "location": "Woodstock, IL, United States",
-      "postedAtMs": null,
-      "datePosted": null,
-      "days": null,
-      "salary": null,
-      "source": "Direct ATS (smartrecruiters)",
-      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/Dominos",
       "sourceFailureRuns": 0,
       "retainedAfterSourceFailure": false
     },
