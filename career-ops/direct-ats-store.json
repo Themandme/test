@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:49:53.958Z",
+  "generatedAt": "2026-12-19T15:56:58.043Z",
   "scope": "Official non-Workday ATS boards; 10-mile town-centre proxy around Owings Mills",
   "maxFailedRefreshRuns": 3,
   "sourceHealth": [
@@ -28,7 +28,7 @@
       "name": "Curaleaf",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 211,
+      "fetched": 207,
       "kept": 0
     },
     {
@@ -85,7 +85,7 @@
       "provider": "icims",
       "status": "failed",
       "reason": "This operation was aborted",
-      "retained": 4
+      "retained": 0
     },
     {
       "name": "Bartlett Tree Experts",
@@ -98,7 +98,7 @@
       "name": "Footprint Solutions",
       "provider": "jobvite",
       "status": "success",
-      "fetched": 18,
+      "fetched": 21,
       "kept": 1
     },
     {
@@ -112,21 +112,21 @@
       "name": "Nexplore",
       "provider": "rippling",
       "status": "success",
-      "fetched": 163,
+      "fetched": 167,
       "kept": 0
     },
     {
       "name": "WPM Real Estate Management",
       "provider": "rippling",
       "status": "success",
-      "fetched": 15,
+      "fetched": 16,
       "kept": 3
     },
     {
       "name": "America's Best",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 902,
+      "fetched": 885,
       "kept": 1
     },
     {
@@ -147,8 +147,8 @@
       "name": "Sonic Automotive",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 324,
-      "kept": 4
+      "fetched": 329,
+      "kept": 5
     }
   ],
   "jobs": [
@@ -163,7 +163,7 @@
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 2,
+      "sourceFailureRuns": 3,
       "retainedAfterSourceFailure": true,
       "sourceFailure": "This operation was aborted"
     },
@@ -178,7 +178,7 @@
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 2,
+      "sourceFailureRuns": 3,
       "retainedAfterSourceFailure": true,
       "sourceFailure": "This operation was aborted"
     },
@@ -193,66 +193,6 @@
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 2,
-      "retainedAfterSourceFailure": true,
-      "sourceFailure": "This operation was aborted"
-    },
-    {
-      "company": "OSL Retail Services",
-      "title": "Wireless Retail Sales Associate - W3434",
-      "url": "https://uscareers-oslrs.icims.com/jobs/107210/wireless-retail-sales-associate---w3434/job",
-      "location": "US-IL-WOODSTOCK",
-      "postedAtMs": 1796274000000,
-      "datePosted": "2026-12-03T05:00:00.000Z",
-      "days": 13,
-      "salary": null,
-      "source": "Direct ATS (icims)",
-      "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 3,
-      "retainedAfterSourceFailure": true,
-      "sourceFailure": "This operation was aborted"
-    },
-    {
-      "company": "OSL Retail Services",
-      "title": "Territory Sales Lead - W2577/W3804/W1867",
-      "url": "https://uscareers-oslrs.icims.com/jobs/105400/territory-sales-lead---w2577-w3804-w1867/job",
-      "location": "US-MD-COCKEYSVILLE | US-MD-RANDALLSTOWN | US-MD-WESTMINSTER",
-      "postedAtMs": 1796014800000,
-      "datePosted": "2026-11-30T05:00:00.000Z",
-      "days": 16,
-      "salary": null,
-      "source": "Direct ATS (icims)",
-      "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 3,
-      "retainedAfterSourceFailure": true,
-      "sourceFailure": "This operation was aborted"
-    },
-    {
-      "company": "OSL Retail Services",
-      "title": "Wireless Retail Sales Associate - W3804",
-      "url": "https://uscareers-oslrs.icims.com/jobs/105226/wireless-retail-sales-associate---w3804/job",
-      "location": "US-MD-RANDALLSTOWN",
-      "postedAtMs": 1795582800000,
-      "datePosted": "2026-11-25T05:00:00.000Z",
-      "days": 21,
-      "salary": null,
-      "source": "Direct ATS (icims)",
-      "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 3,
-      "retainedAfterSourceFailure": true,
-      "sourceFailure": "This operation was aborted"
-    },
-    {
-      "company": "OSL Retail Services",
-      "title": "Wireless Retail Sales Associate - W2647",
-      "url": "https://uscareers-oslrs.icims.com/jobs/105104/wireless-retail-sales-associate---w2647/job",
-      "location": "US-VA-WOODSTOCK",
-      "postedAtMs": 1795410000000,
-      "datePosted": "2026-11-23T05:00:00.000Z",
-      "days": 23,
-      "salary": null,
-      "source": "Direct ATS (icims)",
-      "sourceBoard": "icims:https://uscareers-oslrs.icims.com/jobs/search?ss=1",
       "sourceFailureRuns": 3,
       "retainedAfterSourceFailure": true,
       "sourceFailure": "This operation was aborted"
@@ -268,7 +208,7 @@
       "salary": null,
       "source": "Direct ATS (icims)",
       "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 2,
+      "sourceFailureRuns": 3,
       "retainedAfterSourceFailure": true,
       "sourceFailure": "This operation was aborted"
     },
@@ -423,6 +363,20 @@
       "salary": null,
       "source": "Direct ATS (smartrecruiters)",
       "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/PublicStorage",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
+    {
+      "company": "Sonic Automotive",
+      "title": "Apprentice Technician - Audi Owings Mills",
+      "url": "https://jobs.smartrecruiters.com/SonicAutomotive/744000167935705-apprentice-technician-audi-owings-mills",
+      "location": "Owings Mills, MD, United States",
+      "postedAtMs": null,
+      "datePosted": null,
+      "days": null,
+      "salary": null,
+      "source": "Direct ATS (smartrecruiters)",
+      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/SonicAutomotive",
       "sourceFailureRuns": 0,
       "retainedAfterSourceFailure": false
     },
