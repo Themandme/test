@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:56:58.043Z",
+  "generatedAt": "2026-12-20T16:12:49.797Z",
   "scope": "Official non-Workday ATS boards; 10-mile town-centre proxy around Owings Mills",
   "maxFailedRefreshRuns": 3,
   "sourceHealth": [
@@ -78,7 +78,7 @@
       "provider": "icims",
       "status": "failed",
       "reason": "This operation was aborted",
-      "retained": 2
+      "retained": 0
     },
     {
       "name": "OSL Retail Services",
@@ -92,7 +92,7 @@
       "provider": "icims",
       "status": "failed",
       "reason": "This operation was aborted",
-      "retained": 2
+      "retained": 0
     },
     {
       "name": "Footprint Solutions",
@@ -126,7 +126,7 @@
       "name": "America's Best",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 885,
+      "fetched": 882,
       "kept": 1
     },
     {
@@ -140,78 +140,18 @@
       "name": "Public Storage",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 493,
+      "fetched": 494,
       "kept": 2
     },
     {
       "name": "Sonic Automotive",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 329,
-      "kept": 5
+      "fetched": 326,
+      "kept": 4
     }
   ],
   "jobs": [
-    {
-      "company": "Bartlett Tree Experts",
-      "title": "Arborist Climber",
-      "url": "https://englishcareers-bartlett.icims.com/jobs/37654/arborist-climber/job",
-      "location": "US-MD-Finksburg",
-      "postedAtMs": 1796965200000,
-      "datePosted": "2026-12-11T05:00:00.000Z",
-      "days": 5,
-      "salary": null,
-      "source": "Direct ATS (icims)",
-      "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 3,
-      "retainedAfterSourceFailure": true,
-      "sourceFailure": "This operation was aborted"
-    },
-    {
-      "company": "Marvin",
-      "title": "Retail Brand Ambassador - Lead Generator",
-      "url": "https://infinity-jobs-marvin.icims.com/jobs/13486/retail-brand-ambassador---lead-generator/job",
-      "location": "US-MD-Glen Burnie, MD | US-MD-Hanover | US-MD-Elkridge | US-MD-Glen Burnie, MD | US-MD-Owings Mills | US-MD-Baltimore",
-      "postedAtMs": 1796360400000,
-      "datePosted": "2026-12-04T05:00:00.000Z",
-      "days": 12,
-      "salary": null,
-      "source": "Direct ATS (icims)",
-      "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 3,
-      "retainedAfterSourceFailure": true,
-      "sourceFailure": "This operation was aborted"
-    },
-    {
-      "company": "Marvin",
-      "title": "Retail Brand Ambassador - Lead Generator",
-      "url": "https://infinity-jobs-marvin.icims.com/jobs/13485/retail-brand-ambassador---lead-generator/job",
-      "location": "US-MD-Baltimore | US-MD-Hanover | US-MD-Elkridge | US-MD-Glen Burnie, MD | US-MD-Owings Mills",
-      "postedAtMs": 1796360400000,
-      "datePosted": "2026-12-04T05:00:00.000Z",
-      "days": 12,
-      "salary": null,
-      "source": "Direct ATS (icims)",
-      "sourceBoard": "icims:https://infinity-jobs-marvin.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 3,
-      "retainedAfterSourceFailure": true,
-      "sourceFailure": "This operation was aborted"
-    },
-    {
-      "company": "Bartlett Tree Experts",
-      "title": "Arborist Crew Leader",
-      "url": "https://englishcareers-bartlett.icims.com/jobs/36447/arborist-crew-leader/job",
-      "location": "US-MD-Finksburg",
-      "postedAtMs": 1792728000000,
-      "datePosted": "2026-10-23T04:00:00.000Z",
-      "days": 54,
-      "salary": null,
-      "source": "Direct ATS (icims)",
-      "sourceBoard": "icims:https://englishcareers-bartlett.icims.com/jobs/search?ss=1",
-      "sourceFailureRuns": 3,
-      "retainedAfterSourceFailure": true,
-      "sourceFailure": "This operation was aborted"
-    },
     {
       "company": "JMS Celebree School",
       "title": "Celebree School of Owings Mills - Now Hiring FT - Teacher for Infants (A)",
@@ -363,20 +303,6 @@
       "salary": null,
       "source": "Direct ATS (smartrecruiters)",
       "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/PublicStorage",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "Sonic Automotive",
-      "title": "Apprentice Technician - Audi Owings Mills",
-      "url": "https://jobs.smartrecruiters.com/SonicAutomotive/744000167935705-apprentice-technician-audi-owings-mills",
-      "location": "Owings Mills, MD, United States",
-      "postedAtMs": null,
-      "datePosted": null,
-      "days": null,
-      "salary": null,
-      "source": "Direct ATS (smartrecruiters)",
-      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/SonicAutomotive",
       "sourceFailureRuns": 0,
       "retainedAfterSourceFailure": false
     },
