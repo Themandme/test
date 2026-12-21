@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:12:49.797Z",
+  "generatedAt": "2026-12-21T20:18:18.344Z",
   "scope": "Official non-Workday ATS boards; 10-mile town-centre proxy around Owings Mills",
   "maxFailedRefreshRuns": 3,
   "sourceHealth": [
@@ -7,8 +7,8 @@
       "name": "JMS Celebree School",
       "provider": "bamboohr",
       "status": "success",
-      "fetched": 10,
-      "kept": 3
+      "fetched": 8,
+      "kept": 2
     },
     {
       "name": "STEPS Behavioral Health",
@@ -21,77 +21,77 @@
       "name": "The 1916 Company",
       "provider": "bamboohr",
       "status": "success",
-      "fetched": 11,
+      "fetched": 12,
       "kept": 1
     },
     {
       "name": "Curaleaf",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 207,
+      "fetched": 206,
       "kept": 0
     },
     {
       "name": "Mercer Advisors",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 104,
+      "fetched": 105,
       "kept": 0
     },
     {
       "name": "Cellular Sales",
       "provider": "icims",
       "status": "failed",
-      "reason": "This operation was aborted",
+      "reason": "fetch failed",
       "retained": 0
     },
     {
       "name": "Crash Champions",
       "provider": "icims",
       "status": "failed",
-      "reason": "This operation was aborted",
+      "reason": "fetch failed",
       "retained": 0
     },
     {
       "name": "Dewberry",
       "provider": "icims",
       "status": "failed",
-      "reason": "This operation was aborted",
+      "reason": "fetch failed",
       "retained": 0
     },
     {
       "name": "Enterprise Mobility",
       "provider": "icims",
       "status": "failed",
-      "reason": "This operation was aborted",
+      "reason": "fetch failed",
       "retained": 0
     },
     {
       "name": "FutureCare",
       "provider": "icims",
       "status": "failed",
-      "reason": "This operation was aborted",
+      "reason": "fetch failed",
       "retained": 0
     },
     {
       "name": "Marvin",
       "provider": "icims",
       "status": "failed",
-      "reason": "This operation was aborted",
+      "reason": "fetch failed",
       "retained": 0
     },
     {
       "name": "OSL Retail Services",
       "provider": "icims",
       "status": "failed",
-      "reason": "This operation was aborted",
+      "reason": "fetch failed",
       "retained": 0
     },
     {
       "name": "Bartlett Tree Experts",
       "provider": "icims",
       "status": "failed",
-      "reason": "This operation was aborted",
+      "reason": "fetch failed",
       "retained": 0
     },
     {
@@ -105,14 +105,14 @@
       "name": "Mainspring Recovery",
       "provider": "rippling",
       "status": "success",
-      "fetched": 13,
+      "fetched": 15,
       "kept": 0
     },
     {
       "name": "Nexplore",
       "provider": "rippling",
       "status": "success",
-      "fetched": 167,
+      "fetched": 153,
       "kept": 0
     },
     {
@@ -126,7 +126,7 @@
       "name": "America's Best",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 882,
+      "fetched": 874,
       "kept": 1
     },
     {
@@ -134,13 +134,13 @@
       "provider": "smartrecruiters",
       "status": "success",
       "fetched": 5000,
-      "kept": 0
+      "kept": 4
     },
     {
       "name": "Public Storage",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 494,
+      "fetched": 493,
       "kept": 2
     },
     {
@@ -170,20 +170,6 @@
       "company": "JMS Celebree School",
       "title": "Celebree School of Owings Mills is looking for top-quality Teacher Aides!",
       "url": "https://celebreeny.bamboohr.com/careers/101",
-      "location": "Owings mills, Maryland",
-      "postedAtMs": null,
-      "datePosted": null,
-      "days": null,
-      "salary": null,
-      "source": "Direct ATS (bamboohr)",
-      "sourceBoard": "bamboohr:https://celebreeny.bamboohr.com/careers",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "JMS Celebree School",
-      "title": "Celebree School of Owings Mills - Now Hiring FT - Teacher for Preschool 2B",
-      "url": "https://celebreeny.bamboohr.com/careers/107",
       "location": "Owings mills, Maryland",
       "postedAtMs": null,
       "datePosted": null,
@@ -279,9 +265,65 @@
       "retainedAfterSourceFailure": false
     },
     {
+      "company": "Domino's",
+      "title": "Assistant Manager(04366) - 493 W Reservoir Rd.",
+      "url": "https://jobs.smartrecruiters.com/Dominos/744000168148764-assistant-manager-04366-493-w-reservoir-rd",
+      "location": "Woodstock, VA, United States",
+      "postedAtMs": null,
+      "datePosted": null,
+      "days": null,
+      "salary": null,
+      "source": "Direct ATS (smartrecruiters)",
+      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/Dominos",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
+    {
+      "company": "Domino's",
+      "title": "Customer Service Rep(04125) - 12195 Hwy 92",
+      "url": "https://jobs.smartrecruiters.com/Dominos/744000168153252-customer-service-rep-04125-12195-hwy-92",
+      "location": "Woodstock, GA, United States",
+      "postedAtMs": null,
+      "datePosted": null,
+      "days": null,
+      "salary": null,
+      "source": "Direct ATS (smartrecruiters)",
+      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/Dominos",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
+    {
+      "company": "Domino's",
+      "title": "Customer Service Rep(04132) - 2265 Towne Lake Pkwy",
+      "url": "https://jobs.smartrecruiters.com/Dominos/744000168080403-customer-service-rep-04132-2265-towne-lake-pkwy",
+      "location": "Woodstock, GA, United States",
+      "postedAtMs": null,
+      "datePosted": null,
+      "days": null,
+      "salary": null,
+      "source": "Direct ATS (smartrecruiters)",
+      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/Dominos",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
+    {
+      "company": "Domino's",
+      "title": "Delivery Driver(04132) - 2265 Towne Lake Pkwy",
+      "url": "https://jobs.smartrecruiters.com/Dominos/744000168070192-delivery-driver-04132-2265-towne-lake-pkwy",
+      "location": "Woodstock, GA, United States",
+      "postedAtMs": null,
+      "datePosted": null,
+      "days": null,
+      "salary": null,
+      "source": "Direct ATS (smartrecruiters)",
+      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/Dominos",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
+    {
       "company": "Public Storage",
       "title": "Customer Service - Self Storage Manager",
-      "url": "https://jobs.smartrecruiters.com/PublicStorage/744000164918189-customer-service-self-storage-manager",
+      "url": "https://jobs.smartrecruiters.com/PublicStorage/744000168274511-customer-service-self-storage-manager",
       "location": "Randallstown, MD, United States",
       "postedAtMs": null,
       "datePosted": null,
@@ -295,7 +337,7 @@
     {
       "company": "Public Storage",
       "title": "Customer Service - Self Storage Manager",
-      "url": "https://jobs.smartrecruiters.com/PublicStorage/744000164918069-customer-service-self-storage-manager",
+      "url": "https://jobs.smartrecruiters.com/PublicStorage/744000168276387-customer-service-self-storage-manager",
       "location": "Owings Mills, MD, United States",
       "postedAtMs": null,
       "datePosted": null,
