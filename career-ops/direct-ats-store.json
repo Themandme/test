@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:56:29.081Z",
+  "generatedAt": "2026-12-24T17:48:37.639Z",
   "scope": "Official non-Workday ATS boards; 10-mile town-centre proxy around Owings Mills",
   "maxFailedRefreshRuns": 3,
   "sourceHealth": [
@@ -7,7 +7,7 @@
       "name": "JMS Celebree School",
       "provider": "bamboohr",
       "status": "success",
-      "fetched": 8,
+      "fetched": 9,
       "kept": 2
     },
     {
@@ -28,14 +28,14 @@
       "name": "Curaleaf",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 215,
+      "fetched": 216,
       "kept": 0
     },
     {
       "name": "Mercer Advisors",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 103,
+      "fetched": 99,
       "kept": 0
     },
     {
@@ -112,21 +112,21 @@
       "name": "Nexplore",
       "provider": "rippling",
       "status": "success",
-      "fetched": 148,
+      "fetched": 147,
       "kept": 0
     },
     {
       "name": "WPM Real Estate Management",
       "provider": "rippling",
       "status": "success",
-      "fetched": 20,
-      "kept": 3
+      "fetched": 17,
+      "kept": 2
     },
     {
       "name": "America's Best",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 852,
+      "fetched": 847,
       "kept": 1
     },
     {
@@ -134,13 +134,13 @@
       "provider": "smartrecruiters",
       "status": "success",
       "fetched": 5000,
-      "kept": 4
+      "kept": 3
     },
     {
       "name": "Public Storage",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 476,
+      "fetched": 472,
       "kept": 2
     },
     {
@@ -205,20 +205,6 @@
       "salary": null,
       "source": "Direct ATS (jobvite)",
       "sourceBoard": "jobvite:https://jobs.jobvite.com/fprs",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "WPM Real Estate Management",
-      "title": "IT Operations Manager",
-      "url": "https://ats.rippling.com/wpm-real-estate/jobs/06d37a26-e397-46ac-ba5e-eb317bc31f44",
-      "location": "Owings Mills, MD",
-      "postedAtMs": null,
-      "datePosted": null,
-      "days": null,
-      "salary": null,
-      "source": "Direct ATS (rippling)",
-      "sourceBoard": "rippling:https://ats.rippling.com/wpm-real-estate/jobs",
       "sourceFailureRuns": 0,
       "retainedAfterSourceFailure": false
     },
@@ -296,20 +282,6 @@
       "company": "Domino's",
       "title": "Customer Service Rep(04366) - 493 W Reservoir Rd.",
       "url": "https://jobs.smartrecruiters.com/Dominos/744000168398268-customer-service-rep-04366-493-w-reservoir-rd",
-      "location": "Woodstock, VA, United States",
-      "postedAtMs": null,
-      "datePosted": null,
-      "days": null,
-      "salary": null,
-      "source": "Direct ATS (smartrecruiters)",
-      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/Dominos",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "Domino's",
-      "title": "Delivery Driver(04366) - 493 W Reservoir Rd.",
-      "url": "https://jobs.smartrecruiters.com/Dominos/744000168369474-delivery-driver-04366-493-w-reservoir-rd",
       "location": "Woodstock, VA, United States",
       "postedAtMs": null,
       "datePosted": null,
