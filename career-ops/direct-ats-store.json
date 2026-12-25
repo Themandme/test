@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:48:37.639Z",
+  "generatedAt": "2026-12-25T17:50:04.208Z",
   "scope": "Official non-Workday ATS boards; 10-mile town-centre proxy around Owings Mills",
   "maxFailedRefreshRuns": 3,
   "sourceHealth": [
@@ -28,7 +28,7 @@
       "name": "Curaleaf",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 216,
+      "fetched": 215,
       "kept": 0
     },
     {
@@ -134,20 +134,20 @@
       "provider": "smartrecruiters",
       "status": "success",
       "fetched": 5000,
-      "kept": 3
+      "kept": 5
     },
     {
       "name": "Public Storage",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 472,
+      "fetched": 467,
       "kept": 2
     },
     {
       "name": "Sonic Automotive",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 329,
+      "fetched": 332,
       "kept": 4
     }
   ],
@@ -252,8 +252,22 @@
     },
     {
       "company": "Domino's",
-      "title": "Assistant Manager(04132) - 2265 Towne Lake Pkwy",
-      "url": "https://jobs.smartrecruiters.com/Dominos/744000168448300-assistant-manager-04132-2265-towne-lake-pkwy",
+      "title": "Customer Service Rep(09185) - 701 S. Eastwood Dr.",
+      "url": "https://jobs.smartrecruiters.com/Dominos/744000168956683-customer-service-rep-09185-701-s-eastwood-dr",
+      "location": "Woodstock, IL, United States",
+      "postedAtMs": null,
+      "datePosted": null,
+      "days": null,
+      "salary": null,
+      "source": "Direct ATS (smartrecruiters)",
+      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/Dominos",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
+    {
+      "company": "Domino's",
+      "title": "Delivery Driver(04125)",
+      "url": "https://jobs.smartrecruiters.com/Dominos/744000168947876-delivery-driver-04125",
       "location": "Woodstock, GA, United States",
       "postedAtMs": null,
       "datePosted": null,
@@ -266,9 +280,9 @@
     },
     {
       "company": "Domino's",
-      "title": "Assistant Manager(04696) - 3502 Brenbrook Dr.",
-      "url": "https://jobs.smartrecruiters.com/Dominos/744000168401686-assistant-manager-04696-3502-brenbrook-dr",
-      "location": "Randallstown, MD, United States",
+      "title": "Assistant Manager(04125)",
+      "url": "https://jobs.smartrecruiters.com/Dominos/744000168946234-assistant-manager-04125",
+      "location": "Woodstock, GA, United States",
       "postedAtMs": null,
       "datePosted": null,
       "days": null,
@@ -280,9 +294,23 @@
     },
     {
       "company": "Domino's",
-      "title": "Customer Service Rep(04366) - 493 W Reservoir Rd.",
-      "url": "https://jobs.smartrecruiters.com/Dominos/744000168398268-customer-service-rep-04366-493-w-reservoir-rd",
-      "location": "Woodstock, VA, United States",
+      "title": "Delivery Driver(09185) - 701 S. Eastwood Dr.",
+      "url": "https://jobs.smartrecruiters.com/Dominos/744000168927469-delivery-driver-09185-701-s-eastwood-dr",
+      "location": "Woodstock, IL, United States",
+      "postedAtMs": null,
+      "datePosted": null,
+      "days": null,
+      "salary": null,
+      "source": "Direct ATS (smartrecruiters)",
+      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/Dominos",
+      "sourceFailureRuns": 0,
+      "retainedAfterSourceFailure": false
+    },
+    {
+      "company": "Domino's",
+      "title": "Assistant Manager(04132) - 2265 Towne Lake Pkwy",
+      "url": "https://jobs.smartrecruiters.com/Dominos/744000168448300-assistant-manager-04132-2265-towne-lake-pkwy",
+      "location": "Woodstock, GA, United States",
       "postedAtMs": null,
       "datePosted": null,
       "days": null,
