@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:50:04.208Z",
+  "generatedAt": "2026-12-26T16:53:35.612Z",
   "scope": "Official non-Workday ATS boards; 10-mile town-centre proxy around Owings Mills",
   "maxFailedRefreshRuns": 3,
   "sourceHealth": [
@@ -112,7 +112,7 @@
       "name": "Nexplore",
       "provider": "rippling",
       "status": "success",
-      "fetched": 147,
+      "fetched": 148,
       "kept": 0
     },
     {
