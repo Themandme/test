@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:25:35.304Z",
+  "generatedAt": "2026-12-28T21:33:55.542Z",
   "scope": "Official non-Workday ATS boards; 10-mile town-centre proxy around Owings Mills",
   "maxFailedRefreshRuns": 3,
   "sourceHealth": [
@@ -28,7 +28,7 @@
       "name": "Curaleaf",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 215,
+      "fetched": 216,
       "kept": 0
     },
     {
@@ -112,7 +112,7 @@
       "name": "Nexplore",
       "provider": "rippling",
       "status": "success",
-      "fetched": 148,
+      "fetched": 146,
       "kept": 0
     },
     {
@@ -126,7 +126,7 @@
       "name": "America's Best",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 844,
+      "fetched": 847,
       "kept": 1
     },
     {
@@ -140,14 +140,14 @@
       "name": "Public Storage",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 467,
+      "fetched": 471,
       "kept": 2
     },
     {
       "name": "Sonic Automotive",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 333,
+      "fetched": 335,
       "kept": 4
     }
   ],
