@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:55:53.536Z",
+  "generatedAt": "2026-12-30T23:18:48.823Z",
   "scope": "Official non-Workday ATS boards; 10-mile town-centre proxy around Owings Mills",
   "maxFailedRefreshRuns": 3,
   "sourceHealth": [
@@ -28,14 +28,14 @@
       "name": "Curaleaf",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 213,
+      "fetched": 212,
       "kept": 0
     },
     {
       "name": "Mercer Advisors",
       "provider": "greenhouse",
       "status": "success",
-      "fetched": 98,
+      "fetched": 96,
       "kept": 0
     },
     {
@@ -98,21 +98,21 @@
       "name": "Footprint Solutions",
       "provider": "jobvite",
       "status": "success",
-      "fetched": 20,
+      "fetched": 19,
       "kept": 1
     },
     {
       "name": "Mainspring Recovery",
       "provider": "rippling",
       "status": "success",
-      "fetched": 18,
+      "fetched": 17,
       "kept": 0
     },
     {
       "name": "Nexplore",
       "provider": "rippling",
       "status": "success",
-      "fetched": 147,
+      "fetched": 148,
       "kept": 0
     },
     {
@@ -126,7 +126,7 @@
       "name": "America's Best",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 845,
+      "fetched": 856,
       "kept": 1
     },
     {
@@ -134,20 +134,20 @@
       "provider": "smartrecruiters",
       "status": "success",
       "fetched": 5000,
-      "kept": 5
+      "kept": 4
     },
     {
       "name": "Public Storage",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 463,
+      "fetched": 491,
       "kept": 2
     },
     {
       "name": "Sonic Automotive",
       "provider": "smartrecruiters",
       "status": "success",
-      "fetched": 334,
+      "fetched": 312,
       "kept": 3
     }
   ],
@@ -297,20 +297,6 @@
       "title": "Assistant Manager(04125)",
       "url": "https://jobs.smartrecruiters.com/Dominos/744000168946234-assistant-manager-04125",
       "location": "Woodstock, GA, United States",
-      "postedAtMs": null,
-      "datePosted": null,
-      "days": null,
-      "salary": null,
-      "source": "Direct ATS (smartrecruiters)",
-      "sourceBoard": "smartrecruiters:https://jobs.smartrecruiters.com/Dominos",
-      "sourceFailureRuns": 0,
-      "retainedAfterSourceFailure": false
-    },
-    {
-      "company": "Domino's",
-      "title": "Delivery Driver(09185) - 701 S. Eastwood Dr.",
-      "url": "https://jobs.smartrecruiters.com/Dominos/744000168927469-delivery-driver-09185-701-s-eastwood-dr",
-      "location": "Woodstock, IL, United States",
       "postedAtMs": null,
       "datePosted": null,
       "days": null,
