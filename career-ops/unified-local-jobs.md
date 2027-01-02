@@ -1,6 +1,6 @@
 # Unified local and remote job search
 
-_Updated 2027-01-01 18:55 UTC · 461 deduplicated openings_
+_Updated 2027-01-02 17:27 UTC · 457 deduplicated openings_
 
 30-mile Owings Mills core plus clearly flagged Baltimore-area government and university boards, and nationwide U.S. remote jobs posted within the last 24 hours with published salary floors above $55,000. State-restricted remote listings are excluded. Official/direct listings replace aggregator duplicates without collapsing separate locations or requisitions. Scores prioritize plausible qualifications, interview likelihood, pay, career value, recency, and low overqualification risk; older standing recruitments and likely advanced classifications are demoted.
 
@@ -10,15 +10,15 @@ _Updated 2027-01-01 18:55 UTC · 461 deduplicated openings_
 |---|---|---|
 | HiringCafe local | expired-cache | 2026-09-07T05:46:39.355Z |
 | HiringCafe remote | unavailable | never |
-| Other direct ATS boards | 13 healthy / 8 failed | 2027-01-01T18:54:34.423Z |
+| Other direct ATS boards | 13 healthy / 8 failed | 2027-01-02T17:27:30.675Z |
 
 ## Sources
 
 | Source | Openings |
 |---|---:|
 | County/city NEOGOV | 221 |
-| State of Maryland JobAps | 104 |
 | Direct employer board | 101 |
+| State of Maryland JobAps | 100 |
 | official university board | 25 |
 | Direct ATS (smartrecruiters) | 4 |
 | Direct ATS (bamboohr) | 3 |
@@ -63,13 +63,13 @@ _Updated 2027-01-01 18:55 UTC · 461 deduplicated openings_
 | 73 | State of Maryland — Worker's Compensation Commission | [Deputy Director, Insurance, Compliance and Reporting (ICR) (PROGRAM MANAGER III)](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=005478&R3=0044) | Baltimore City | $93k–$133k/yr | State of Maryland JobAps | Professional | senior/lead experience check; regional/public board—not exact-radius verified |
 | 73 | State of Maryland — DHCD - Office of the Secretary | [HCD Community Program Administrator II (NC26038/557740) (Housing Innovation Finance and Analytics Lead)](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=001207&R3=0005) | Baltimore City | $36.73–$40.55/hr | State of Maryland JobAps | Professional | senior/lead experience check; regional/public board—not exact-radius verified |
 | 72 | Baltimore County Government | [Police Officer (Ages 20 years and 4 months and Older)](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5573993/police-officer-ages-20-years-and-4-months-and-older) | Various locations throughout Baltimore County, MD | $74k–$81k/yr | County/city NEOGOV | Review | — |
-| 72 | Baltimore County Government | [Claims Adjuster](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5484340/claims-adjuster) | Towson, MD | $72k–$79k/yr | County/city NEOGOV | Review | — |
-| 72 | Baltimore County Government | [Law Fellow (Temporary) - Non-Merit ](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5362919/law-fellow-temporary-non-merit) | Towson, MD | $25/hr | County/city NEOGOV | Review | — |
-| 72 | Baltimore County Government | [Paralegal - Non-Merit](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5255221/paralegal-non-merit) | Towson, MD | $26.39–$36.37/hr | County/city NEOGOV | Review | — |
-| 72 | Baltimore County Government | [Review Appraiser](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5439119/review-appraiser) | Towson, MD | $61k–$69k/yr | County/city NEOGOV | Review | — |
 | 72 | State of Maryland — Department of Public Safety and Correctional Svcs | [CORRECTIONAL OFFICER CAPTAIN (Environmental Compliance & Safety Officer)](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=004084&R3=0009) | Baltimore City | $75k–$118k/yr | State of Maryland JobAps | Review | regional/public board—not exact-radius verified |
 | 72 | State of Maryland — MSP - Field Operations Bureau | [MSP Emergency Dispatcher Trn](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=24&R2=003784&R3=0001) | Allegany Anne Arundel Baltimore City Baltimore County Calvert Caroline Carroll Cecil Charles Dorchester Frederick Garrett Harford Howard Kent Montgomery Prince George's Queen Anne's Somerset St. Mary's Talbot Washington County Wicomico Worcester | $45k–$71k/yr | State of Maryland JobAps | Customer service | older posting—verify still active; regional/public board—not exact-radius verified |
 | 72 | T. Rowe Price | [Retail Investment Services Associate](https://troweprice.wd5.myworkdayjobs.com/troweprice/job/Owings-Mills-MD/Retail-Investment-Services-Associate_84347-1) | Owings Mills, MD | — | Direct employer board | Customer service | pay undisclosed |
+| 71 | Baltimore County Government | [Claims Adjuster](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5484340/claims-adjuster) | Towson, MD | $72k–$79k/yr | County/city NEOGOV | Review | — |
+| 71 | Baltimore County Government | [Law Fellow (Temporary) - Non-Merit ](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5362919/law-fellow-temporary-non-merit) | Towson, MD | $25/hr | County/city NEOGOV | Review | — |
+| 71 | Baltimore County Government | [Paralegal - Non-Merit](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5255221/paralegal-non-merit) | Towson, MD | $26.39–$36.37/hr | County/city NEOGOV | Review | — |
+| 71 | Baltimore County Government | [Review Appraiser](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5439119/review-appraiser) | Towson, MD | $61k–$69k/yr | County/city NEOGOV | Review | — |
 | 71 | Baltimore County Government | [Recreation and Parks - Bilingual Park Ranger Spanish/English - Temporary Non-Merit ](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5484753/recreation-and-parks-bilingual-park-ranger-spanish-english-temporary-non-meri) | Various locations throughout Baltimore County, MD | $27.34/hr | County/city NEOGOV | Review | — |
 | 71 | Baltimore County Government | [Public Works Inspector](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5591404/public-works-inspector) | Towson, MD | $48k–$56k/yr | County/city NEOGOV | Review | — |
 | 71 | State of Maryland — MSDE - Division of Spec Educ/Early Intervent Svcs | [Special Education State Personnel Development Specialist (Education Program Specialist I)](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=005055&R3=0020) | Baltimore City | $93k–$147k/yr | State of Maryland JobAps | Review | regional/public board—not exact-radius verified |
@@ -91,7 +91,6 @@ _Updated 2027-01-01 18:55 UTC · 461 deduplicated openings_
 | 68 | State of Maryland — OPD General Administration | [FISCAL ACCOUNTS TECHNICIAN I/II Series](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=004523&R3=0021) | Baltimore City | $49k–$83k/yr | State of Maryland JobAps | Review | level II experience check; regional/public board—not exact-radius verified |
 | 68 | State of Maryland — Maryland Insurance Administration | [GOVERNMENT RELATIONS LIAISON (ADMINISTRATOR II)](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=006095&R3=0005) | Baltimore City | $72k–$113k/yr | State of Maryland JobAps | Review | level II experience check; regional/public board—not exact-radius verified |
 | 68 | Howard County Government | [Architectural Historian/Historic Preservation Planner-(Planning Specialist II)-Planning and Zoning](https://www.governmentjobs.com/careers/howardcounty/jobs/5587613/architectural-historian-historic-preservation-planner-planning-specialist-ii-pl) | Ellicott City, MD | $71k–$137k/yr | County/city NEOGOV | Review | level II experience check |
-| 68 | State of Maryland — MDH RICA Baltimore | [CAMH ASSOCIATE II, CI (Part-Time Contractual)](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=004658&R3=0002) | Baltimore City | $22.19–$28.71/hr | State of Maryland JobAps | Review | level II experience check; regional/public board—not exact-radius verified |
 | 68 | Baltimore County Government | [Engineering Assistant (Permit Processing)](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5473652/engineering-assistant-permit-processing) | Towson, MD | $42k–$48k/yr | County/city NEOGOV | Review | — |
 | 68 | Baltimore County Government | [Judicial Assistant I for Circuit Court Judge - Non-Merit](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5584322/judicial-assistant-i-for-circuit-court-judge-non-merit) | Towson, MD | $53k–$74k/yr | County/city NEOGOV | Review | — |
 | 68 | Baltimore County Government | [Dental Hygienist](https://www.governmentjobs.com/careers/baltimorecounty/jobs/4247562/dental-hygienist) | Various locations throughout Baltimore County, MD | $53k–$61k/yr | County/city NEOGOV | Review | — |
@@ -101,8 +100,6 @@ _Updated 2027-01-01 18:55 UTC · 461 deduplicated openings_
 | 68 | Baltimore County Government | [Heating and Air Conditioning Mechanic I](https://www.governmentjobs.com/careers/baltimorecounty/jobs/4976435/heating-and-air-conditioning-mechanic-i) | Various locations throughout Baltimore County, MD | $22.65–$25.98/hr | County/city NEOGOV | Review | — |
 | 68 | Baltimore County Government | [Language Resources Coordinator - Non-Merit](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5574419/language-resources-coordinator-non-merit) | Towson, MD | $56k–$75k/yr | County/city NEOGOV | Review | — |
 | 68 | Baltimore County Government | [Geographic Information System Specialist I](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5572438/geographic-information-system-specialist-i) | Towson, MD | $53k–$61k/yr | County/city NEOGOV | Review | — |
-| 68 | Baltimore County Government | [Deputy Sheriff Assistant SWORN (For Retired Sworn Police and Sheriff Employees ONLY)](https://www.governmentjobs.com/careers/baltimorecounty/jobs/4091003/deputy-sheriff-assistant-sworn-for-retired-sworn-police-and-sheriff-employees-on) | Towson, MD | $35/hr | County/city NEOGOV | Review | — |
-| 68 | Baltimore County Government | [Deputy Sheriff (Entry Level)](https://www.governmentjobs.com/careers/baltimorecounty/jobs/4011816/deputy-sheriff-entry-level) | Towson, MD | $60k–$73k/yr | County/city NEOGOV | Review | — |
 | 68 | Baltimore County Government | [Management Analyst I (HHS Finance and Administration)](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5377253/management-analyst-i-hhs-finance-and-administration) | Towson, MD | $52k–$60k/yr | County/city NEOGOV | Professional | classification may require prior professional experience; older continuous/standing recruitment |
 | 68 | Baltimore County Government | [Police Cadet (Ages 17 1/2 to 20 years and 4 months)](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5574032/police-cadet-ages-17-1-2-to-20-years-and-4-months) | Various locations throughout Baltimore County, MD | $40k–$44k/yr | County/city NEOGOV | Review | — |
 | 68 | Baltimore County Government | [Office Coordinator ](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5503262/office-coordinator) | Towson, MD | $41k–$47k/yr | County/city NEOGOV | Review | — |
@@ -110,9 +107,9 @@ _Updated 2027-01-01 18:55 UTC · 461 deduplicated openings_
 | 68 | Stevenson University | [Maintenance Technician (HVAC/R-Building Automation Systems)](https://stevenson.peopleadmin.com/postings/11029) | Owings Mills / Stevenson, MD | — | official university board | Professional | posting age unknown; pay undisclosed |
 | 67 | State of Maryland — DGS Office of the Secretary | [Deputy Secretary (EXEC AIDE X)](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=009650&R3=0002) | Baltimore City | $190k–$220k/yr | State of Maryland JobAps | Review | regional/public board—not exact-radius verified |
 | 67 | Baltimore County Government | [Permit Zone Coordinator Non-Merit](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5578666/permit-zone-coordinator-non-merit) | Towson, MD | $18.91–$28.84/hr | County/city NEOGOV | Review | — |
-| 67 | State of Maryland — MDH RICA Baltimore | [BUILDING SERVICES WORKER](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=004556&R3=0015) | Baltimore City | $39k–$50k/yr | State of Maryland JobAps | Review | regional/public board—not exact-radius verified |
-| 67 | State of Maryland — MDH RICA Baltimore | [INSTRUCTIONAL ASSISTANT I](https://www.jobapscloud.com/MD/sup/BulPreview.asp?R1=26&R2=000629&R3=0001) | Baltimore City | $39k–$50k/yr | State of Maryland JobAps | Review | regional/public board—not exact-radius verified |
 | 66 | Baltimore County Government | [Planner II - Community Planning](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5463310/planner-ii-community-planning) | Towson, MD | $58k–$66k/yr | County/city NEOGOV | Review | level II experience check |
+| 66 | Baltimore County Government | [Deputy Sheriff Assistant SWORN (For Retired Sworn Police and Sheriff Employees ONLY)](https://www.governmentjobs.com/careers/baltimorecounty/jobs/4091003/deputy-sheriff-assistant-sworn-for-retired-sworn-police-and-sheriff-employees-on) | Towson, MD | $35/hr | County/city NEOGOV | Review | — |
+| 66 | Baltimore County Government | [Deputy Sheriff (Entry Level)](https://www.governmentjobs.com/careers/baltimorecounty/jobs/4011816/deputy-sheriff-entry-level) | Towson, MD | $60k–$73k/yr | County/city NEOGOV | Review | — |
 | 66 | Baltimore County Government | [Electrical Trade Code Inspection & Enforcement Officer ](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5564591/electrical-trade-code-inspection-enforcement-officer) | Towson, MD | $56k–$64k/yr | County/city NEOGOV | Review | — |
 | 66 | Baltimore County Government | [Utilities Superintendent (Water and Sewer- Pipeline Maintenance)](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5563096/utilities-superintendent-water-and-sewer-pipeline-maintenance) | Fullerton, MD | $76k–$83k/yr | County/city NEOGOV | Review | — |
 | 66 | Baltimore County Government | [Natural Resource Specialist I - Watershed Management](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5539530/natural-resource-specialist-i-watershed-management) | Towson, MD | $51k–$58k/yr | County/city NEOGOV | Review | — |
@@ -129,6 +126,9 @@ _Updated 2027-01-01 18:55 UTC · 461 deduplicated openings_
 | 65 | Baltimore County Government | [Correctional Maintenance Mechanic II](https://www.governmentjobs.com/careers/baltimorecounty/jobs/3884299/correctional-maintenance-mechanic-ii) | Towson, MD | $23.73–$27.20/hr | County/city NEOGOV | Review | level II experience check |
 | 65 | Baltimore County Government | [Senior Software Engineer - Non-Merit](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5446969/senior-software-engineer-non-merit) | Towson, MD | $59.41–$78.49/hr | County/city NEOGOV | Professional | senior/lead experience check; older continuous/standing recruitment |
 | 65 | Montgomery County Government | [Police Officer Candidate](https://www.governmentjobs.com/careers/montgomerycountymd/jobs/5500142/police-officer-candidate) | 8751 Snouffer School Rd Gaithersburg MD 20879 USA | $72k–$86k/yr | County/city NEOGOV | Review | — |
+| 65 | Baltimore County Government | [Behavioral Health Analyst - Specialist Lead](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5422768/behavioral-health-analyst-specialist-lead) | Towson, MD | $40.82–$47.28/hr | County/city NEOGOV | Professional | senior/lead experience check; older continuous/standing recruitment |
+| 65 | Howard County Government | [Cold Case Investigator - (Contingent Professional) - Police Department, Major Crimes Bureau](https://www.governmentjobs.com/careers/howardcounty/jobs/5346826/cold-case-investigator-contingent-professional-police-department-major-cri) | MD 21043, MD | $16–$38/hr | County/city NEOGOV | Review | — |
+| 65 | Baltimore County Government | [Weighmaster](https://www.governmentjobs.com/careers/baltimorecounty/jobs/5401014/weighmaster) | Eastern Sanitary Landfill Days Cove Rd White Marsh, MD | $40k–$46k/yr | County/city NEOGOV | Review | — |
 
 ## Notes
 
